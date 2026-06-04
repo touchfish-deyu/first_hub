@@ -1,0 +1,1030 @@
+{
+  "target_url": "https://betterme-pilates.com/first-page-brand-palette?flow=2117",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "locale": "en-US",
+  "max_depth": 5,
+  "max_options": 5,
+  "state_count": 19,
+  "states": [
+    {
+      "state_id": "000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn",
+      "url": "https://betterme-pilates.com/first-page-brand-palette?flow=2117",
+      "title": "Pilates for beginners",
+      "path": [],
+      "text_excerpt": "PILATES FOR BEGINNERS SELECT YOUR AGE TO START 1-MINUTE QUIZ Age: 18-29 Age: 30-39 Age: 40-49 Age: 50+ By choosing your age and continuing you agree to our Terms of Service | Privacy Policy Please review before continuing Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn.html",
+      "captured_at_epoch": 1780562584.0782747,
+      "options": [
+        {
+          "index": 0,
+          "text": "Age: 18-29",
+          "selector": "text=Age: 18-29"
+        },
+        {
+          "index": 2,
+          "text": "Age: 30-39",
+          "selector": "text=Age: 30-39"
+        },
+        {
+          "index": 4,
+          "text": "Age: 40-49",
+          "selector": "text=Age: 40-49"
+        },
+        {
+          "index": 6,
+          "text": "Age: 50+",
+          "selector": "text=Age: 50+"
+        },
+        {
+          "index": 8,
+          "text": "choosing your age and continuing",
+          "selector": "text=choosing your age and continuing"
+        }
+      ]
+    },
+    {
+      "state_id": "001-age-18-29-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "Age: 18-29"
+      ],
+      "text_excerpt": "Over 10 million people have chosen BetterMe CONTINUE Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\001-age-18-29-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\001-age-18-29-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21.html",
+      "captured_at_epoch": 1780562590.2405555,
+      "options": [
+        {
+          "index": 0,
+          "text": "CONTINUE",
+          "selector": "text=CONTINUE"
+        }
+      ]
+    },
+    {
+      "state_id": "002-age-30-39-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "Age: 30-39"
+      ],
+      "text_excerpt": "Over 10 million people have chosen BetterMe CONTINUE Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\002-age-30-39-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\002-age-30-39-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21.html",
+      "captured_at_epoch": 1780562595.8420572,
+      "options": [
+        {
+          "index": 0,
+          "text": "CONTINUE",
+          "selector": "text=CONTINUE"
+        }
+      ]
+    },
+    {
+      "state_id": "003-age-40-49-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "Age: 40-49"
+      ],
+      "text_excerpt": "Over 10 million people have chosen BetterMe CONTINUE Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\003-age-40-49-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\003-age-40-49-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21.html",
+      "captured_at_epoch": 1780562601.8214564,
+      "options": [
+        {
+          "index": 0,
+          "text": "CONTINUE",
+          "selector": "text=CONTINUE"
+        }
+      ]
+    },
+    {
+      "state_id": "004-age-50-https-betterme-pilates-com-generated-questionary-brand-palette-flow-2117",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "Age: 50+"
+      ],
+      "text_excerpt": "Over 10 million people have chosen BetterMe CONTINUE Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\004-age-50-https-betterme-pilates-com-generated-questionary-brand-palette-flow-2117.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\004-age-50-https-betterme-pilates-com-generated-questionary-brand-palette-flow-2117.html",
+      "captured_at_epoch": 1780562607.9546962,
+      "options": [
+        {
+          "index": 0,
+          "text": "CONTINUE",
+          "selector": "text=CONTINUE"
+        }
+      ]
+    },
+    {
+      "state_id": "005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal",
+      "url": "https://betterme-pilates.com/first-page-brand-palette?flow=2117",
+      "title": "Pilates for beginners",
+      "path": [
+        "choosing your age and continuing"
+      ],
+      "text_excerpt": "PILATES FOR BEGINNERS SELECT YOUR AGE TO START 1-MINUTE QUIZ Age: 18-29 Age: 30-39 Age: 40-49 Age: 50+ By choosing your age and continuing you agree to our Terms of Service | Privacy Policy Please review before continuing Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal.html",
+      "captured_at_epoch": 1780562614.1275294,
+      "options": [
+        {
+          "index": 0,
+          "text": "Age: 18-29",
+          "selector": "text=Age: 18-29"
+        },
+        {
+          "index": 2,
+          "text": "Age: 30-39",
+          "selector": "text=Age: 30-39"
+        },
+        {
+          "index": 4,
+          "text": "Age: 40-49",
+          "selector": "text=Age: 40-49"
+        },
+        {
+          "index": 6,
+          "text": "Age: 50+",
+          "selector": "text=Age: 50+"
+        },
+        {
+          "index": 8,
+          "text": "choosing your age and continuing",
+          "selector": "text=choosing your age and continuing"
+        }
+      ]
+    },
+    {
+      "state_id": "006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "Age: 18-29",
+        "CONTINUE"
+      ],
+      "text_excerpt": "My Profile What is your main goal? Lose weight Increase muscle strength Develop flexibility Reduce stress & worry Improve posture Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett.html",
+      "captured_at_epoch": 1780562622.7162662,
+      "options": [
+        {
+          "index": 0,
+          "text": "Lose weight",
+          "selector": "text=Lose weight"
+        },
+        {
+          "index": 4,
+          "text": "Increase muscle strength",
+          "selector": "text=Increase muscle strength"
+        },
+        {
+          "index": 8,
+          "text": "Develop flexibility",
+          "selector": "text=Develop flexibility"
+        },
+        {
+          "index": 12,
+          "text": "Reduce stress & worry",
+          "selector": "text=Reduce stress & worry"
+        },
+        {
+          "index": 16,
+          "text": "Improve posture",
+          "selector": "text=Improve posture"
+        }
+      ]
+    },
+    {
+      "state_id": "007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "Age: 18-29"
+      ],
+      "text_excerpt": "My Profile What is your main goal? Lose weight Increase muscle strength Develop flexibility Reduce stress & worry Improve posture Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated.html",
+      "captured_at_epoch": 1780562663.3813102,
+      "options": [
+        {
+          "index": 0,
+          "text": "Lose weight",
+          "selector": "text=Lose weight"
+        },
+        {
+          "index": 4,
+          "text": "Increase muscle strength",
+          "selector": "text=Increase muscle strength"
+        },
+        {
+          "index": 8,
+          "text": "Develop flexibility",
+          "selector": "text=Develop flexibility"
+        },
+        {
+          "index": 12,
+          "text": "Reduce stress & worry",
+          "selector": "text=Reduce stress & worry"
+        },
+        {
+          "index": 16,
+          "text": "Improve posture",
+          "selector": "text=Improve posture"
+        }
+      ]
+    },
+    {
+      "state_id": "008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "Age: 30-39"
+      ],
+      "text_excerpt": "My Profile What is your main goal? Lose weight Increase muscle strength Develop flexibility Reduce stress & worry Improve posture Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated.html",
+      "captured_at_epoch": 1780562671.9976468,
+      "options": [
+        {
+          "index": 0,
+          "text": "Lose weight",
+          "selector": "text=Lose weight"
+        },
+        {
+          "index": 4,
+          "text": "Increase muscle strength",
+          "selector": "text=Increase muscle strength"
+        },
+        {
+          "index": 8,
+          "text": "Develop flexibility",
+          "selector": "text=Develop flexibility"
+        },
+        {
+          "index": 12,
+          "text": "Reduce stress & worry",
+          "selector": "text=Reduce stress & worry"
+        },
+        {
+          "index": 16,
+          "text": "Improve posture",
+          "selector": "text=Improve posture"
+        }
+      ]
+    },
+    {
+      "state_id": "009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "Age: 40-49"
+      ],
+      "text_excerpt": "My Profile What is your main goal? Lose weight Increase muscle strength Develop flexibility Reduce stress & worry Improve posture Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated.html",
+      "captured_at_epoch": 1780562680.5747015,
+      "options": [
+        {
+          "index": 0,
+          "text": "Lose weight",
+          "selector": "text=Lose weight"
+        },
+        {
+          "index": 4,
+          "text": "Increase muscle strength",
+          "selector": "text=Increase muscle strength"
+        },
+        {
+          "index": 8,
+          "text": "Develop flexibility",
+          "selector": "text=Develop flexibility"
+        },
+        {
+          "index": 12,
+          "text": "Reduce stress & worry",
+          "selector": "text=Reduce stress & worry"
+        },
+        {
+          "index": 16,
+          "text": "Improve posture",
+          "selector": "text=Improve posture"
+        }
+      ]
+    },
+    {
+      "state_id": "010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "Age: 50+"
+      ],
+      "text_excerpt": "My Profile What is your main goal? Lose weight Increase muscle strength Develop flexibility Reduce stress & worry Improve posture Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que.html",
+      "captured_at_epoch": 1780562688.650553,
+      "options": [
+        {
+          "index": 0,
+          "text": "Lose weight",
+          "selector": "text=Lose weight"
+        },
+        {
+          "index": 4,
+          "text": "Increase muscle strength",
+          "selector": "text=Increase muscle strength"
+        },
+        {
+          "index": 8,
+          "text": "Develop flexibility",
+          "selector": "text=Develop flexibility"
+        },
+        {
+          "index": 12,
+          "text": "Reduce stress & worry",
+          "selector": "text=Reduce stress & worry"
+        },
+        {
+          "index": 16,
+          "text": "Improve posture",
+          "selector": "text=Improve posture"
+        }
+      ]
+    },
+    {
+      "state_id": "011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme",
+      "url": "https://betterme-pilates.com/first-page-brand-palette?flow=2117",
+      "title": "Pilates for beginners",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing"
+      ],
+      "text_excerpt": "PILATES FOR BEGINNERS SELECT YOUR AGE TO START 1-MINUTE QUIZ Age: 18-29 Age: 30-39 Age: 40-49 Age: 50+ By choosing your age and continuing you agree to our Terms of Service | Privacy Policy Please review before continuing Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme.html",
+      "captured_at_epoch": 1780562696.716065,
+      "options": [
+        {
+          "index": 0,
+          "text": "Age: 18-29",
+          "selector": "text=Age: 18-29"
+        },
+        {
+          "index": 2,
+          "text": "Age: 30-39",
+          "selector": "text=Age: 30-39"
+        },
+        {
+          "index": 4,
+          "text": "Age: 40-49",
+          "selector": "text=Age: 40-49"
+        },
+        {
+          "index": 6,
+          "text": "Age: 50+",
+          "selector": "text=Age: 50+"
+        },
+        {
+          "index": 8,
+          "text": "choosing your age and continuing",
+          "selector": "text=choosing your age and continuing"
+        }
+      ]
+    },
+    {
+      "state_id": "012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "Age: 18-29",
+        "Lose weight"
+      ],
+      "text_excerpt": "My Profile How would you describe your physical build? Slim Mid-sized Plus-sized Significantly overweight Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co.html",
+      "captured_at_epoch": 1780562762.147032,
+      "options": [
+        {
+          "index": 0,
+          "text": "Slim",
+          "selector": "text=Slim"
+        },
+        {
+          "index": 4,
+          "text": "Mid-sized",
+          "selector": "text=Mid-sized"
+        },
+        {
+          "index": 8,
+          "text": "Plus-sized",
+          "selector": "text=Plus-sized"
+        },
+        {
+          "index": 12,
+          "text": "Significantly overweight",
+          "selector": "text=Significantly overweight"
+        }
+      ]
+    },
+    {
+      "state_id": "013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing",
+        "Age: 18-29"
+      ],
+      "text_excerpt": "My Profile How would you describe your physical build? Slim Mid-sized Plus-sized Significantly overweight Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http.html",
+      "captured_at_epoch": 1780563027.9582758,
+      "options": [
+        {
+          "index": 0,
+          "text": "Slim",
+          "selector": "text=Slim"
+        },
+        {
+          "index": 4,
+          "text": "Mid-sized",
+          "selector": "text=Mid-sized"
+        },
+        {
+          "index": 8,
+          "text": "Plus-sized",
+          "selector": "text=Plus-sized"
+        },
+        {
+          "index": 12,
+          "text": "Significantly overweight",
+          "selector": "text=Significantly overweight"
+        }
+      ]
+    },
+    {
+      "state_id": "014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing",
+        "Age: 30-39"
+      ],
+      "text_excerpt": "My Profile How would you describe your physical build? Slim Mid-sized Plus-sized Significantly overweight Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http.html",
+      "captured_at_epoch": 1780563039.0837736,
+      "options": [
+        {
+          "index": 0,
+          "text": "Slim",
+          "selector": "text=Slim"
+        },
+        {
+          "index": 4,
+          "text": "Mid-sized",
+          "selector": "text=Mid-sized"
+        },
+        {
+          "index": 8,
+          "text": "Plus-sized",
+          "selector": "text=Plus-sized"
+        },
+        {
+          "index": 12,
+          "text": "Significantly overweight",
+          "selector": "text=Significantly overweight"
+        }
+      ]
+    },
+    {
+      "state_id": "015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing",
+        "Age: 40-49"
+      ],
+      "text_excerpt": "My Profile How would you describe your physical build? Slim Mid-sized Plus-sized Significantly overweight Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http.html",
+      "captured_at_epoch": 1780563050.2965493,
+      "options": [
+        {
+          "index": 0,
+          "text": "Slim",
+          "selector": "text=Slim"
+        },
+        {
+          "index": 4,
+          "text": "Mid-sized",
+          "selector": "text=Mid-sized"
+        },
+        {
+          "index": 8,
+          "text": "Plus-sized",
+          "selector": "text=Plus-sized"
+        },
+        {
+          "index": 12,
+          "text": "Significantly overweight",
+          "selector": "text=Significantly overweight"
+        }
+      ]
+    },
+    {
+      "state_id": "016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing",
+        "Age: 50+"
+      ],
+      "text_excerpt": "My Profile How would you describe your physical build? Slim Mid-sized Plus-sized Significantly overweight Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b.html",
+      "captured_at_epoch": 1780563060.9813375,
+      "options": [
+        {
+          "index": 0,
+          "text": "Slim",
+          "selector": "text=Slim"
+        },
+        {
+          "index": 4,
+          "text": "Mid-sized",
+          "selector": "text=Mid-sized"
+        },
+        {
+          "index": 8,
+          "text": "Plus-sized",
+          "selector": "text=Plus-sized"
+        },
+        {
+          "index": 12,
+          "text": "Significantly overweight",
+          "selector": "text=Significantly overweight"
+        }
+      ]
+    },
+    {
+      "state_id": "017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your",
+      "url": "https://betterme-pilates.com/first-page-brand-palette?flow=2117",
+      "title": "Pilates for beginners",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing",
+        "choosing your age and continuing"
+      ],
+      "text_excerpt": "PILATES FOR BEGINNERS SELECT YOUR AGE TO START 1-MINUTE QUIZ Age: 18-29 Age: 30-39 Age: 40-49 Age: 50+ By choosing your age and continuing you agree to our Terms of Service | Privacy Policy Please review before continuing Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your.html",
+      "captured_at_epoch": 1780563072.1453705,
+      "options": [
+        {
+          "index": 0,
+          "text": "Age: 18-29",
+          "selector": "text=Age: 18-29"
+        },
+        {
+          "index": 2,
+          "text": "Age: 30-39",
+          "selector": "text=Age: 30-39"
+        },
+        {
+          "index": 4,
+          "text": "Age: 40-49",
+          "selector": "text=Age: 40-49"
+        },
+        {
+          "index": 6,
+          "text": "Age: 50+",
+          "selector": "text=Age: 50+"
+        },
+        {
+          "index": 8,
+          "text": "choosing your age and continuing",
+          "selector": "text=choosing your age and continuing"
+        }
+      ]
+    },
+    {
+      "state_id": "018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim",
+      "url": "https://betterme-pilates.com/generated-questionary-brand-palette?flow=2117",
+      "title": "Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "path": [
+        "choosing your age and continuing",
+        "choosing your age and continuing",
+        "Age: 18-29",
+        "Slim"
+      ],
+      "text_excerpt": "My Profile What is your “dream body”? Thin Toned Curvy Average Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back Policy e-Privacy Settings We will be glad to assist you via email. Please send your questions and feedback here or to support@betterme.world Quiz: Which Diet and Workout Plan is Best for You? | BetterMe",
+      "screenshot": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim.png",
+      "html": "D:\\workstation\\betterme\\pipeline\\outputs\\funnel_snapshots\\018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim.html",
+      "captured_at_epoch": 1780563139.4998565,
+      "options": [
+        {
+          "index": 0,
+          "text": "Thin",
+          "selector": "text=Thin"
+        },
+        {
+          "index": 4,
+          "text": "Toned",
+          "selector": "text=Toned"
+        },
+        {
+          "index": 8,
+          "text": "Curvy",
+          "selector": "text=Curvy"
+        },
+        {
+          "index": 12,
+          "text": "Average",
+          "selector": "text=Average"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn",
+      "option": "Age: 18-29",
+      "depth": 1
+    },
+    {
+      "from": "000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn",
+      "option": "Age: 30-39",
+      "depth": 1
+    },
+    {
+      "from": "000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn",
+      "option": "Age: 40-49",
+      "depth": 1
+    },
+    {
+      "from": "000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn",
+      "option": "Age: 50+",
+      "depth": 1
+    },
+    {
+      "from": "000-https-betterme-pilates-com-first-page-brand-palette-flow-2117-pilates-for-beginn",
+      "option": "choosing your age and continuing",
+      "depth": 1
+    },
+    {
+      "from": "001-age-18-29-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21",
+      "option": "CONTINUE",
+      "depth": 2
+    },
+    {
+      "from": "002-age-30-39-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21",
+      "option": "CONTINUE",
+      "depth": 2
+    },
+    {
+      "from": "003-age-40-49-https-betterme-pilates-com-generated-questionary-brand-palette-flow-21",
+      "option": "CONTINUE",
+      "depth": 2
+    },
+    {
+      "from": "004-age-50-https-betterme-pilates-com-generated-questionary-brand-palette-flow-2117",
+      "option": "CONTINUE",
+      "depth": 2
+    },
+    {
+      "from": "005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal",
+      "option": "Age: 18-29",
+      "depth": 2
+    },
+    {
+      "from": "005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal",
+      "option": "Age: 30-39",
+      "depth": 2
+    },
+    {
+      "from": "005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal",
+      "option": "Age: 40-49",
+      "depth": 2
+    },
+    {
+      "from": "005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal",
+      "option": "Age: 50+",
+      "depth": 2
+    },
+    {
+      "from": "005-choosing-your-age-and-continuing-https-betterme-pilates-com-first-page-brand-pal",
+      "option": "choosing your age and continuing",
+      "depth": 2
+    },
+    {
+      "from": "006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett",
+      "option": "Lose weight",
+      "depth": 3
+    },
+    {
+      "from": "006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett",
+      "option": "Increase muscle strength",
+      "depth": 3
+    },
+    {
+      "from": "006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett",
+      "option": "Develop flexibility",
+      "depth": 3
+    },
+    {
+      "from": "006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett",
+      "option": "Reduce stress & worry",
+      "depth": 3
+    },
+    {
+      "from": "006-age-18-29-continue-https-betterme-pilates-com-generated-questionary-brand-palett",
+      "option": "Improve posture",
+      "depth": 3
+    },
+    {
+      "from": "007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated",
+      "option": "Lose weight",
+      "depth": 3
+    },
+    {
+      "from": "007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated",
+      "option": "Increase muscle strength",
+      "depth": 3
+    },
+    {
+      "from": "007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated",
+      "option": "Develop flexibility",
+      "depth": 3
+    },
+    {
+      "from": "007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated",
+      "option": "Reduce stress & worry",
+      "depth": 3
+    },
+    {
+      "from": "007-choosing-your-age-and-continuing-age-18-29-https-betterme-pilates-com-generated",
+      "option": "Improve posture",
+      "depth": 3
+    },
+    {
+      "from": "008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated",
+      "option": "Lose weight",
+      "depth": 3
+    },
+    {
+      "from": "008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated",
+      "option": "Increase muscle strength",
+      "depth": 3
+    },
+    {
+      "from": "008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated",
+      "option": "Develop flexibility",
+      "depth": 3
+    },
+    {
+      "from": "008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated",
+      "option": "Reduce stress & worry",
+      "depth": 3
+    },
+    {
+      "from": "008-choosing-your-age-and-continuing-age-30-39-https-betterme-pilates-com-generated",
+      "option": "Improve posture",
+      "depth": 3
+    },
+    {
+      "from": "009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated",
+      "option": "Lose weight",
+      "depth": 3
+    },
+    {
+      "from": "009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated",
+      "option": "Increase muscle strength",
+      "depth": 3
+    },
+    {
+      "from": "009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated",
+      "option": "Develop flexibility",
+      "depth": 3
+    },
+    {
+      "from": "009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated",
+      "option": "Reduce stress & worry",
+      "depth": 3
+    },
+    {
+      "from": "009-choosing-your-age-and-continuing-age-40-49-https-betterme-pilates-com-generated",
+      "option": "Improve posture",
+      "depth": 3
+    },
+    {
+      "from": "010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que",
+      "option": "Lose weight",
+      "depth": 3
+    },
+    {
+      "from": "010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que",
+      "option": "Increase muscle strength",
+      "depth": 3
+    },
+    {
+      "from": "010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que",
+      "option": "Develop flexibility",
+      "depth": 3
+    },
+    {
+      "from": "010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que",
+      "option": "Reduce stress & worry",
+      "depth": 3
+    },
+    {
+      "from": "010-choosing-your-age-and-continuing-age-50-https-betterme-pilates-com-generated-que",
+      "option": "Improve posture",
+      "depth": 3
+    },
+    {
+      "from": "011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme",
+      "option": "Age: 18-29",
+      "depth": 3
+    },
+    {
+      "from": "011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme",
+      "option": "Age: 30-39",
+      "depth": 3
+    },
+    {
+      "from": "011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme",
+      "option": "Age: 40-49",
+      "depth": 3
+    },
+    {
+      "from": "011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme",
+      "option": "Age: 50+",
+      "depth": 3
+    },
+    {
+      "from": "011-choosing-your-age-and-continuing-choosing-your-age-and-continuing-https-betterme",
+      "option": "choosing your age and continuing",
+      "depth": 3
+    },
+    {
+      "from": "012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co",
+      "option": "Slim",
+      "depth": 4
+    },
+    {
+      "from": "012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co",
+      "option": "Mid-sized",
+      "depth": 4
+    },
+    {
+      "from": "012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co",
+      "option": "Plus-sized",
+      "depth": 4
+    },
+    {
+      "from": "012-choosing-your-age-and-continuing-age-18-29-lose-weight-https-betterme-pilates-co",
+      "option": "Significantly overweight",
+      "depth": 4
+    },
+    {
+      "from": "013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http",
+      "option": "Slim",
+      "depth": 4
+    },
+    {
+      "from": "013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http",
+      "option": "Mid-sized",
+      "depth": 4
+    },
+    {
+      "from": "013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http",
+      "option": "Plus-sized",
+      "depth": 4
+    },
+    {
+      "from": "013-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-http",
+      "option": "Significantly overweight",
+      "depth": 4
+    },
+    {
+      "from": "014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http",
+      "option": "Slim",
+      "depth": 4
+    },
+    {
+      "from": "014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http",
+      "option": "Mid-sized",
+      "depth": 4
+    },
+    {
+      "from": "014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http",
+      "option": "Plus-sized",
+      "depth": 4
+    },
+    {
+      "from": "014-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-30-39-http",
+      "option": "Significantly overweight",
+      "depth": 4
+    },
+    {
+      "from": "015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http",
+      "option": "Slim",
+      "depth": 4
+    },
+    {
+      "from": "015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http",
+      "option": "Mid-sized",
+      "depth": 4
+    },
+    {
+      "from": "015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http",
+      "option": "Plus-sized",
+      "depth": 4
+    },
+    {
+      "from": "015-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-40-49-http",
+      "option": "Significantly overweight",
+      "depth": 4
+    },
+    {
+      "from": "016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b",
+      "option": "Slim",
+      "depth": 4
+    },
+    {
+      "from": "016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b",
+      "option": "Mid-sized",
+      "depth": 4
+    },
+    {
+      "from": "016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b",
+      "option": "Plus-sized",
+      "depth": 4
+    },
+    {
+      "from": "016-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-50-https-b",
+      "option": "Significantly overweight",
+      "depth": 4
+    },
+    {
+      "from": "017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your",
+      "option": "Age: 18-29",
+      "depth": 4
+    },
+    {
+      "from": "017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your",
+      "option": "Age: 30-39",
+      "depth": 4
+    },
+    {
+      "from": "017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your",
+      "option": "Age: 40-49",
+      "depth": 4
+    },
+    {
+      "from": "017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your",
+      "option": "Age: 50+",
+      "depth": 4
+    },
+    {
+      "from": "017-choosing-your-age-and-continuing-choosing-your-age-and-continuing-choosing-your",
+      "option": "choosing your age and continuing",
+      "depth": 4
+    },
+    {
+      "from": "018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim",
+      "option": "Thin",
+      "depth": 5
+    },
+    {
+      "from": "018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim",
+      "option": "Toned",
+      "depth": 5
+    },
+    {
+      "from": "018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim",
+      "option": "Curvy",
+      "depth": 5
+    },
+    {
+      "from": "018-choosing-your-age-and-continuing-choosing-your-age-and-continuing-age-18-29-slim",
+      "option": "Average",
+      "depth": 5
+    }
+  ]
+}

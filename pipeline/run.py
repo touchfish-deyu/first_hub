@@ -13,7 +13,8 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 
-FIELDS = ["用例 ID", "模块", "子模块", "优先级", "用例类型", "前置条件", "步骤", "预期结果", "来源标签", "关联风险 ID"]
+FIELDS = ["用例 ID", "模块", "子模块", "优先级", "用例类型", "前置条件", "步骤", "预期结果", "来源标签", "关联风险 ID", "漏斗路径", "快照路径"]
+REQUIRED_FIELDS = FIELDS[:10]
 MODULES = ["Quiz", "Paywall", "Checkout", "Cross-cutting", "Subscription"]
 TYPES = ["Happy", "Negative", "Boundary", "Compatibility", "A11y", "Localization", "Performance", "Security"]
 SOURCES = ["[AI生成]", "[AI+人工修改]", "[人工原创]"]
@@ -33,8 +34,8 @@ def short_hash(text):
     return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
 
 
-def row(case_id, module, submodule, priority, case_type, precondition, steps, expected, source, risk):
-    return dict(zip(FIELDS, [case_id, module, submodule, priority, case_type, precondition, steps, expected, source, risk]))
+def row(case_id, module, submodule, priority, case_type, precondition, steps, expected, source, risk, funnel_path="", snapshot_path=""):
+    return dict(zip(FIELDS, [case_id, module, submodule, priority, case_type, precondition, steps, expected, source, risk, funnel_path, snapshot_path]))
 
 
 class Ids:
@@ -448,11 +449,81 @@ def subscription_cases(ids):
     return rows
 
 
-def generate_cases():
+def snapshot_cases(ids, manifest_path):
+    if not manifest_path or not manifest_path.exists():
+        return []
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    rows = []
+    for state in manifest.get("states", []):
+        path = state.get("path", [])
+        if any(re.search(r"choosing your age|privacy|terms|support@", part, re.I) for part in path):
+            continue
+        options = state.get("options", [])
+        state_id = state.get("state_id", "")
+        path_text = " > ".join(path) if path else "入口页"
+        screenshot = state.get("screenshot", "")
+        html_snapshot = state.get("html", "")
+        filtered_options = [
+            item for item in options
+            if not re.search(r"choosing your age|privacy|terms|support@|over 10 million", item.get("text", ""), re.I)
+        ]
+        visible_options = " / ".join(item.get("text", "") for item in filtered_options[:8]) or "无可见选项"
+        module = "Quiz"
+        risk = "R01"
+        state_text = state.get("text_excerpt", "")
+        state_url = state.get("url", "")
+        if re.search(r"card|paypal|payment|checkout|order summary|total", state_text, re.I):
+            module, risk = "Checkout", "R05"
+        elif re.search(r"paywall|checkout|payment", state_url, re.I) or re.search(r"\$\s?\d|€\s?\d|trial price|discount|limited offer", state_text, re.I):
+            module, risk = "Paywall", "R03"
+        rows.append(row(
+            ids.next("Q" if module == "Quiz" else "PW" if module == "Paywall" else "CK"),
+            module,
+            f"{module} - 点击快照/{state_id}",
+            "P0",
+            "Happy",
+            f"已通过 crawl_funnel.py 点击到路径：{path_text}",
+            step_text(
+                f"从入口页按路径点击：{path_text}",
+                f"打开快照并核对当前可见选项：{visible_options}",
+                "继续点击每个可见选项并确认下一步快照、状态保存和埋点一致",
+            ),
+            "页面文案、选项集合、URL、返回回显和下一步跳转均与快照记录一致；不同选项进入的后续快照不能混淆",
+            "[人工原创]",
+            risk,
+            path_text,
+            f"{screenshot}; {html_snapshot}",
+        ))
+
+        for option in filtered_options[:6]:
+            option_text = option.get("text", "")
+            rows.append(row(
+                ids.next("Q" if module == "Quiz" else "PW" if module == "Paywall" else "CK"),
+                module,
+                f"{module} - 选项分支/{state_id}",
+                "P1",
+                "Boundary",
+                f"当前快照为 {state_id}；漏斗路径：{path_text}",
+                step_text(
+                    f"在该快照点击选项：{option_text}",
+                    "保存点击后的新快照、HTML 和可见选项列表",
+                    "与同层其它选项分支对比下一步页面差异",
+                ),
+                "每个选项分支均产生独立、可追溯的下一步快照；推荐文案、字段约束和下一步测试点按分支差异处理",
+                "[人工原创]",
+                risk,
+                f"{path_text} > {option_text}",
+                f"{screenshot}; {html_snapshot}",
+            ))
+    return rows
+
+
+def generate_cases(manifest_path=None):
     ids = Ids()
     rows = []
     for fn in [quiz_cases, paywall_cases, checkout_cases, cross_cases, subscription_cases]:
         rows.extend(fn(ids))
+    rows.extend(snapshot_cases(ids, manifest_path))
 
     seen = set()
     deduped = []
@@ -469,7 +540,7 @@ def validate(rows):
     case_ids = set()
     module_counts = Counter()
     for line, item in enumerate(rows, 2):
-        missing = [field for field in FIELDS if not item.get(field)]
+        missing = [field for field in REQUIRED_FIELDS if not item.get(field)]
         if missing:
             errors.append(f"line {line}: missing field {missing}")
         if item["用例 ID"] in case_ids:
@@ -555,6 +626,7 @@ def log_pipeline(rows, errors, args, context, elapsed_ms):
         "by_type": {case_type: sum(item["用例类型"] == case_type for item in rows) for case_type in TYPES},
         "by_source": {source: sum(item["来源标签"] == source for item in rows) for source in SOURCES},
         "human_reviewed_ratio": round(sum(item["来源标签"] in {"[AI+人工修改]", "[人工原创]"} for item in rows) / len(rows), 4),
+        "snapshot_case_count": sum(1 for item in rows if item.get("快照路径")),
         "page_context": {
             "source": context["source"],
             "title": context.get("title", ""),
@@ -574,6 +646,7 @@ def main():
     parser.add_argument("--target", default="BetterMe Pilates Quiz -> Paywall -> Checkout funnel")
     parser.add_argument("--output", default=str(root() / "cases" / "betterme_pilates_test_cases.csv"))
     parser.add_argument("--fetch-html", action="store_true", help="Fetch and save a target HTML snapshot before generation.")
+    parser.add_argument("--crawl-manifest", default=str(root() / "pipeline" / "outputs" / "funnel_snapshots" / "manifest.json"))
     parser.add_argument("--mode", choices=["offline", "llm"], default="offline")
     parser.add_argument("--provider", choices=["openai", "anthropic"], default="openai")
     args = parser.parse_args()
@@ -583,7 +656,7 @@ def main():
     if args.mode == "llm" and not (os.getenv("OPENAI_API_KEY") or os.getenv("ANTHROPIC_API_KEY")):
         raise SystemExit("LLM mode requires OPENAI_API_KEY or ANTHROPIC_API_KEY. Use --mode offline for deterministic replay.")
 
-    rows = generate_cases()
+    rows = generate_cases(Path(args.crawl_manifest))
     errors = validate(rows)
     if errors:
         raise SystemExit("\n".join(errors))

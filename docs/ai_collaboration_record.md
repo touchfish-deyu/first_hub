@@ -108,6 +108,8 @@ AI 原始输出片段：
 
 本轮把生成脚本从单纯规则枚举改为“页面上下文 -> prompt 版本 -> AI 种子回放/LLM 模式 -> 人工规则补全 -> 校验”的流水线。`pipeline/outputs/page_context.json` 保存页面上下文摘要；`pipeline/logs/llm_calls.jsonl` 保存 prompt hash、上下文 hash、输入摘要和输出摘要，便于评审判断脚本每次生成的依据。Quiz 部分也从通用模板改为按单选、多选、数值、文本、图片、Loader 分别设计检查点，避免 AI 常见的“所有控件套同一批边界用例”问题。
 
+随后根据真实漏斗“点击后才出现下一步选项”的特点，新增 `pipeline/crawl_funnel.py`：用 Playwright 打开目标 URL，逐步点击可见选项，保存每一步点击后的 PNG/HTML/JSON 快照和 `manifest.json`。`pipeline/run.py` 会读取 manifest，把不同漏斗路径转换为带 `漏斗路径`、`快照路径` 的测试用例，避免把不同选项后的页面差异压扁成同一条抽象用例。
+
 ## 5. AI 协作复盘
 
 AI 在拆模块、铺初始覆盖面、统一字段格式和发现遗漏方面很有价值，尤其适合把“Quiz/Paywall/Checkout/Cross-cutting/Subscription”先展开成一套可校验的骨架。但它也很容易把支付成功、订阅状态、grace period、真实价格档位写成确定事实，这些必须人工拦住。探索性测试、真实 bug 归因、支付与订阅状态机、安全边界的最终判断不应该交给 AI，因为这些环节需要真实环境证据、业务上下文和风险责任。当前脚本适合作为候选人的用例生产流水线：能复现 CSV、能校验字段、能保留 prompt 和日志；若要上生产，还需要接入真实 DOM 抓取、稳定的 LLM JSON repair、页面截图证据、人工 review gate 和 CI 中的自动抽样校验。
