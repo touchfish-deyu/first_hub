@@ -1,0 +1,94 @@
+{
+  "source": "live_html_snapshot",
+  "fetch_error": "",
+  "target_url": "https://betterme-pilates.com/first-page-brand-palette?flow=2117",
+  "target": "BetterMe Pilates Quiz -> Paywall -> Checkout funnel",
+  "html_snapshot": "D:\\workstation\\betterme\\pipeline\\outputs\\page_snapshot.html",
+  "title": "Pilates for beginners",
+  "text_excerpt": "Pilates for beginners function getCookie(name) { var value = \"; \" + document.cookie; var parts = value.split(\"; \" + name + \"=\"); if (parts.length == 2) { return true; } } function reloadOTBanner() { var otConsentSdk = document.getElementById(\"onetrust-consent-sdk\"); if (otConsentSdk) { otConsentSdk.remove(); } if (window.OneTrust != null) { OneTrust.Init(); setTimeout(function() { OneTrust.LoadBanner(); var toggleDisplay = document.getElementsByClassName(\"ot-sdk-show-settings\"); for (var i = 0; i < toggleDisplay.length; i++) { toggleDisplay[i].onclick = function(event) { event.stopImmediatePropagation(); window.OneTrust.ToggleInfoDisplay(); }; } }, 1000); } } function OptanonWrapper() { } PILATES FOR BEGINNERS select your AGE to start 1-minute quiz Age: 18-29 Age: 30-39 Age: 40-49 Age: 50+ By choosing your age and continuing you agree to our Terms of Service Privacy Policy Please review before continuing Docs FAQ Terms and Conditions of use Privacy Policy Subscription Policy Money-Back",
+  "inputs": [
+    {
+      "type": "number",
+      "name": "height_or_weight",
+      "id": "",
+      "placeholder": "cm/kg or ft/lb",
+      "aria-label": "Quiz numeric input"
+    },
+    {
+      "type": "text",
+      "name": "email",
+      "id": "",
+      "placeholder": "email@example.com",
+      "aria-label": "Checkout email"
+    },
+    {
+      "type": "text",
+      "name": "card_number",
+      "id": "",
+      "placeholder": "0000 0000 0000 0000",
+      "aria-label": "Card number"
+    }
+  ],
+  "buttons": [
+    "Continue",
+    "Get my plan",
+    "Pay",
+    "Close offer"
+  ],
+  "links": [
+    "/en/terms",
+    "/en/privacy-policy",
+    "/faq?flow=2117",
+    "/terms?flow=2117",
+    "/privacy-policy?flow=2117",
+    "/subscription-policy?flow=2117",
+    "/money-back-policy?flow=2117"
+  ],
+  "prices": [],
+  "keywords": {
+    "quiz": [
+      "AGE",
+      "Age",
+      "Goal",
+      "Height",
+      "PILATES",
+      "Pilates",
+      "Plan",
+      "QUESTION",
+      "Question",
+      "Quiz",
+      "Weight",
+      "age"
+    ],
+    "paywall": [
+      "Discount",
+      "Month",
+      "Offer",
+      "Plan",
+      "Price",
+      "Subscription",
+      "Trial",
+      "discount",
+      "month",
+      "offer",
+      "plan",
+      "price"
+    ],
+    "checkout": [
+      "Card",
+      "PayPal",
+      "Payment",
+      "card",
+      "payment",
+      "paypal"
+    ],
+    "legal": [
+      "Privacy",
+      "Subscription",
+      "Terms",
+      "privacy",
+      "subscription",
+      "terms"
+    ]
+  }
+}

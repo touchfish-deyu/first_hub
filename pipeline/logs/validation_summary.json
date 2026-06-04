@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-06-04T07:31:17.834380+00:00",
+  "mode": "offline",
+  "total_cases": 206,
+  "by_module": {
+    "Quiz": 50,
+    "Paywall": 47,
+    "Checkout": 44,
+    "Cross-cutting": 35,
+    "Subscription": 30
+  },
+  "by_type": {
+    "Happy": 29,
+    "Negative": 72,
+    "Boundary": 23,
+    "Compatibility": 25,
+    "A11y": 16,
+    "Localization": 20,
+    "Performance": 14,
+    "Security": 7
+  },
+  "by_source": {
+    "[AI生成]": 31,
+    "[AI+人工修改]": 114,
+    "[人工原创]": 61
+  },
+  "human_reviewed_ratio": 0.8495,
+  "page_context": {
+    "source": "live_html_snapshot",
+    "title": "Pilates for beginners",
+    "html_snapshot": "D:\\workstation\\betterme\\pipeline\\outputs\\page_snapshot.html",
+    "prices_found": [],
+    "fetch_error": ""
+  },
+  "validation_errors": []
+}

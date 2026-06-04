@@ -1,0 +1,16 @@
+你是 SDET，请为 BetterMe Pilates Quiz -> Paywall -> Checkout 漏斗生成 Cross-cutting 测试用例。
+
+输出要求：
+- 只输出 JSON 数组，不要 Markdown。
+- 每条对象包含：用例 ID、模块、子模块、优先级、用例类型、前置条件、步骤、预期结果、来源标签、关联风险 ID。
+- 模块固定为 Cross-cutting；优先级只能是 P0/P1/P2；用例类型只能是 Compatibility/A11y/Localization/Performance/Security。
+- 关联风险 ID 只能使用 R01/R06/R07/R08/R09。
+
+覆盖要求：
+- 响应式：mobile 375、tablet 768、desktop 1440。
+- 浏览器：Chrome、Safari、Firefox、Mobile Safari、微信内置浏览器。
+- 可访问性：键盘导航、焦点指示、aria、错误提示、对比度。
+- 本地化：locale、货币、时区、fallback 文案。
+- 性能：首屏加载、弱网、图片失败、Checkout JS 延迟加载。
+- 埋点：step_view、answer_submit、paywall_view、checkout_submit 顺序和去重。
+

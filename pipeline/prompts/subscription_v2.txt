@@ -1,0 +1,4 @@
+请基于 BetterMe Pilates 的 Paywall、Checkout 和 Terms 文案，推断订阅生命周期测试用例。
+
+覆盖试用、激活、续费成功、续费失败、grace period、取消、退款、升级、降级。不要编造已经真实验证的结论。
+

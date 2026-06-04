@@ -1,0 +1,17 @@
+你是 SDET，请为 BetterMe Pilates Quiz 生成可直接交给工程团队执行的测试用例。
+
+输出要求：
+- 只输出 JSON 数组，不要 Markdown。
+- 每条对象包含：用例 ID、模块、子模块、优先级、用例类型、前置条件、步骤、预期结果、来源标签、关联风险 ID。
+- 模块固定为 Quiz；优先级只能是 P0/P1/P2；用例类型只能是 Happy/Negative/Boundary/Compatibility/A11y/Localization/Performance/Security。
+- 关联风险 ID 只能使用 R01/R02/R06/R08/R09。
+
+设计策略：
+- 先按交互原型归类，不要逐页堆砌。
+- 单选卡片重点覆盖必选、切换选择、返回回显、键盘操作。
+- 多选卡片重点覆盖 0 项、全选、取消、最大选择数、移动端触控。
+- 数值输入重点覆盖 min/max/min-1/max+1、cm-ft/in、kg-lb、字段间约束。
+- 自由文本重点覆盖空值、超长、Emoji、SQL/XSS、trim。
+- Loader 重点覆盖慢网、断网恢复、浏览器后退、避免重复提交。
+- 补全横向流程：后退、刷新、关闭重进、多标签页、慢网、断网、直接跳中间 URL、浏览器前进后退键、语言切换。
+

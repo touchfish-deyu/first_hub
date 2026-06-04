@@ -1,0 +1,15 @@
+你是 SDET，请基于 BetterMe Pilates Paywall、Checkout 和 Terms 文案推断订阅生命周期测试用例。
+
+输出要求：
+- 只输出 JSON 数组，不要 Markdown。
+- 每条对象包含：用例 ID、模块、子模块、优先级、用例类型、前置条件、步骤、预期结果、来源标签、关联风险 ID。
+- 模块固定为 Subscription；优先级只能是 P0/P1/P2；用例类型只能是 Happy/Negative/Boundary/Localization/Security。
+- 关联风险 ID 只能使用 R08/R10。
+
+覆盖要求：
+- 试用激活、试用转正、续费成功、续费失败进入 grace period。
+- grace 期挽回、主动取消、取消后退款。
+- 升级套餐、降级套餐、地区税费变化。
+- 权益、账单、通知、取消入口、埋点都要有检查点。
+- 不得编造已经实际验证的结论；前置条件必须写明“推断式设计”或“基于 Paywall/Terms 文案推断”。
+

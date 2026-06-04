@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+pipeline/outputs/page_snapshot.html
+

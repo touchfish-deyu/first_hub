@@ -1,0 +1,6 @@
+# The submitted generator uses only the Python standard library.
+# Optional dependencies for future live extraction/LLM expansion:
+# playwright>=1.44.0
+# openai>=1.0.0
+# anthropic>=0.34.0
+

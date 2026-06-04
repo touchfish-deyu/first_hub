@@ -1,0 +1,21 @@
+你是 SDET，请基于 BetterMe Pilates Quiz -> Paywall -> Checkout 漏斗生成 Checkout 测试用例。
+
+业务上下文：
+- BetterMe 是真实生产环境，严禁真实付款。
+- 支付请求必须通过测试卡 4000 0000 0000 0002、阻断 stripe.com、或脚本拦截来验证。
+- Paywall 的套餐、货币、优惠码和地区会传入 Checkout，金额一致性必须被覆盖。
+
+输出要求：
+- 只输出 JSON 数组，不要 Markdown。
+- 每条对象包含：用例 ID、模块、子模块、优先级、用例类型、前置条件、步骤、预期结果、来源标签、关联风险 ID。
+- 模块固定为 Checkout。
+- 优先级只能是 P0/P1/P2；用例类型只能是 Happy/Negative/Boundary/Compatibility/A11y/Localization/Performance/Security。
+- 来源标签只能是 [AI生成]、[AI+人工修改]、[人工原创]。
+
+覆盖要求：
+- Luhn、实时格式化、粘贴去空格/连字符、卡品牌识别。
+- 有效期、CVV、持卡人姓名、邮箱、国家/邮编、优惠码。
+- Apple Pay / Google Pay / PayPal 入口。
+- 拒付、支付请求超时、Stripe 域名拦截、支付中刷新、双击提交。
+- 每条步骤必须编号，预期结果必须可验证。
+

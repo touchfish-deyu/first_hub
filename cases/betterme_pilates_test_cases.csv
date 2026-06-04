@@ -1,0 +1,207 @@
+﻿用例 ID,模块,子模块,优先级,用例类型,前置条件,步骤,预期结果,来源标签,关联风险 ID
+Q-001,Quiz,Quiz - 年龄选择,P0,Happy,用户位于 年龄选择 页面；原型为单选卡片；代表值：18-29 / 30-39 / 40-49 / 50+,1. 选择 30-39 年龄段 2. 点击选项后进入下一题 3. 核对答案保存、返回回显和埋点事件,答案被保存，返回上一页时选中态仍在,[AI生成],R01
+Q-002,Quiz,Quiz - 年龄选择,P0,Negative,用户位于 年龄选择 页面；原型为单选卡片；代表值：18-29 / 30-39 / 40-49 / 50+,1. 不选择任何年龄段 2. 尝试点击 Continue 或等待自动跳转 3. 核对答案保存、返回回显和埋点事件,页面不跳转，并给出必选状态或禁用提交,[AI+人工修改],R01
+Q-003,Quiz,Quiz - 年龄选择,P1,Boundary,用户位于 年龄选择 页面；原型为单选卡片；代表值：18-29 / 30-39 / 40-49 / 50+,1. 选择最小年龄段 18-29 2. 返回再切换到 50+ 3. 核对答案保存、返回回显和埋点事件,推荐计划基于最新年龄段重算，不保留旧答案,[AI+人工修改],R01
+Q-004,Quiz,Quiz - 年龄选择,P2,A11y,用户位于 年龄选择 页面；原型为单选卡片；代表值：18-29 / 30-39 / 40-49 / 50+,1. 仅用 Tab/Enter 聚焦年龄卡片 2. 选择并进入下一题 3. 核对答案保存、返回回显和埋点事件,焦点顺序合理，读屏可识别选项名称和选中态,[AI生成],R01
+Q-005,Quiz,Quiz - 目标选择,P0,Happy,用户位于 目标选择 页面；原型为单选目标；代表值：lose weight / tone body / improve flexibility / reduce pain,1. 选择 lose weight 2. 继续到体重相关页面 3. 核对答案保存、返回回显和埋点事件,后续目标体重约束使用减重语义,[AI生成],R01
+Q-006,Quiz,Quiz - 目标选择,P1,Negative,用户位于 目标选择 页面；原型为单选目标；代表值：lose weight / tone body / improve flexibility / reduce pain,1. 先选 lose weight 后返回改为 improve flexibility 2. 完成 Quiz 3. 核对答案保存、返回回显和埋点事件,Paywall 前推荐文案与最新目标一致,[人工原创],R01
+Q-007,Quiz,Quiz - 目标选择,P1,Boundary,用户位于 目标选择 页面；原型为单选目标；代表值：lose weight / tone body / improve flexibility / reduce pain,1. 快速连续点击两个目标 2. 观察最终选中态和提交事件 3. 核对答案保存、返回回显和埋点事件,只记录一次有效答案，以最后一次选择为准,[AI+人工修改],R01
+Q-008,Quiz,Quiz - 目标选择,P2,A11y,用户位于 目标选择 页面；原型为单选目标；代表值：lose weight / tone body / improve flexibility / reduce pain,1. 用键盘切换目标卡片 2. 按 Enter 提交 3. 核对答案保存、返回回显和埋点事件,读屏读出目标名称，视觉焦点不丢失,[AI生成],R01
+Q-009,Quiz,Quiz - 关注部位,P0,Happy,用户位于 关注部位 页面；原型为多选卡片；代表值：belly / legs / arms / back,1. 选择 belly 和 back 2. 继续并返回本页 3. 核对答案保存、返回回显和埋点事件,多选答案完整回显，顺序不影响保存,[AI生成],R01
+Q-010,Quiz,Quiz - 关注部位,P1,Boundary,用户位于 关注部位 页面；原型为多选卡片；代表值：belly / legs / arms / back,1. 选择全部关注部位 2. 继续到下一页 3. 核对答案保存、返回回显和埋点事件,全选被接受或达到上限后明确禁用剩余选项,[AI+人工修改],R01
+Q-011,Quiz,Quiz - 关注部位,P0,Negative,用户位于 关注部位 页面；原型为多选卡片；代表值：belly / legs / arms / back,1. 选择后全部取消到 0 项 2. 尝试继续 3. 核对答案保存、返回回显和埋点事件,Continue 禁用或展示至少选择一项提示,[AI+人工修改],R01
+Q-012,Quiz,Quiz - 关注部位,P2,Compatibility,用户位于 关注部位 页面；原型为多选卡片；代表值：belly / legs / arms / back,1. 移动 Safari 视口下滑动多选列表 2. 点选、取消、返回 3. 核对答案保存、返回回显和埋点事件,触控区域可用，选中态和桌面一致,[AI生成],R01
+Q-013,Quiz,Quiz - 当前身高输入,P0,Happy,用户位于 当前身高输入 页面；原型为数值输入；代表值：cm 或 ft/in,1. cm 输入 168 2. 切换到 ft/in 再切回 cm 3. 核对答案保存、返回回显和埋点事件,换算值稳定，四舍五入不造成明显跳变,[AI生成],R02
+Q-014,Quiz,Quiz - 当前身高输入,P0,Boundary,用户位于 当前身高输入 页面；原型为数值输入；代表值：cm 或 ft/in,1. 输入最小有效值、最小值-1、最大值、最大值+1 2. 逐个提交 3. 核对答案保存、返回回显和埋点事件,边界内接受，边界外显示字段级错误,[AI+人工修改],R02
+Q-015,Quiz,Quiz - 当前身高输入,P1,Negative,用户位于 当前身高输入 页面；原型为数值输入；代表值：cm 或 ft/in,1. 输入空格、Emoji、SQL 关键字、XSS 片段 2. 失焦并提交 3. 核对答案保存、返回回显和埋点事件,非法内容被拒绝或转义，页面不执行脚本,[人工原创],R02
+Q-016,Quiz,Quiz - 当前身高输入,P0,Boundary,用户位于 当前身高输入 页面；原型为数值输入；代表值：cm 或 ft/in,1. ft 输入 4、inch 输入 12 2. 提交或失焦 3. 核对答案保存、返回回显和埋点事件,自动进位为 5ft0in 或提示 inch 必须为 0-11,[人工原创],R02
+Q-017,Quiz,Quiz - 当前体重输入,P0,Happy,用户位于 当前体重输入 页面；原型为数值输入；代表值：kg 或 lb,1. kg 输入 70 2. 切换 lb 后返回 3. 核对答案保存、返回回显和埋点事件,kg/lb 等价换算，推荐计算使用同一标准值,[AI生成],R02
+Q-018,Quiz,Quiz - 当前体重输入,P0,Boundary,用户位于 当前体重输入 页面；原型为数值输入；代表值：kg 或 lb,1. 输入 0、1、999、1000 2. 提交并观察错误 3. 核对答案保存、返回回显和埋点事件,不合理体重被拦截，合理边界按产品规则处理,[AI+人工修改],R02
+Q-019,Quiz,Quiz - 当前体重输入,P1,Negative,用户位于 当前体重输入 页面；原型为数值输入；代表值：kg 或 lb,"1. 粘贴 70kg、70,5、70.5.1 2. 提交 3. 核对答案保存、返回回显和埋点事件",格式化或拒绝规则清晰，不进入异常 BMI,[AI+人工修改],R02
+Q-020,Quiz,Quiz - 当前体重输入,P2,Performance,用户位于 当前体重输入 页面；原型为数值输入；代表值：kg 或 lb,1. 弱网下输入并快速点击继续 2. 观察 loading 与提交次数 3. 核对答案保存、返回回显和埋点事件,只提交一次答案，按钮状态可恢复,[人工原创],R02
+Q-021,Quiz,Quiz - 目标体重输入,P0,Boundary,用户位于 目标体重输入 页面；原型为跨字段数值约束；代表值：目标体重需结合当前体重和目标语义,1. 目标为减重，当前体重 70kg，目标体重输入 71kg 2. 提交 3. 核对答案保存、返回回显和埋点事件,提示目标体重应小于当前体重,[人工原创],R02
+Q-022,Quiz,Quiz - 目标体重输入,P0,Boundary,用户位于 目标体重输入 页面；原型为跨字段数值约束；代表值：目标体重需结合当前体重和目标语义,1. 目标为减重，当前体重 70kg，目标体重输入 70kg 2. 提交 3. 核对答案保存、返回回显和埋点事件,提示目标需产生有效变化或按产品规则说明,[人工原创],R02
+Q-023,Quiz,Quiz - 目标体重输入,P0,Happy,用户位于 目标体重输入 页面；原型为跨字段数值约束；代表值：目标体重需结合当前体重和目标语义,1. 当前体重 70kg，目标体重 62kg 2. 继续到计划生成 3. 核对答案保存、返回回显和埋点事件,目标被接受，后续计划展示与减重目标一致,[AI+人工修改],R02
+Q-024,Quiz,Quiz - 目标体重输入,P1,Negative,用户位于 目标体重输入 页面；原型为跨字段数值约束；代表值：目标体重需结合当前体重和目标语义,1. 先用 kg 填写目标，再切 lb 修改 2. 返回检查两个字段 3. 核对答案保存、返回回显和埋点事件,单位切换不破坏当前体重和目标体重关系,[人工原创],R02
+Q-025,Quiz,Quiz - 活动频率,P0,Happy,用户位于 活动频率 页面；原型为滑动条/等级选择；代表值：low / medium / high 或类似等级,1. 选择中间等级 2. 继续并返回 3. 核对答案保存、返回回显和埋点事件,等级保存且滑块位置正确回显,[AI生成],R01
+Q-026,Quiz,Quiz - 活动频率,P1,Boundary,用户位于 活动频率 页面；原型为滑动条/等级选择；代表值：low / medium / high 或类似等级,1. 拖动到最小和最大刻度 2. 分别提交 3. 核对答案保存、返回回显和埋点事件,最小/最大等级都可被明确识别,[AI+人工修改],R01
+Q-027,Quiz,Quiz - 活动频率,P2,A11y,用户位于 活动频率 页面；原型为滑动条/等级选择；代表值：low / medium / high 或类似等级,1. 使用方向键调整滑块 2. 提交 3. 核对答案保存、返回回显和埋点事件,aria-valuenow 或等效文本可被读屏识别,[AI+人工修改],R01
+Q-028,Quiz,Quiz - 活动频率,P2,Compatibility,用户位于 活动频率 页面；原型为滑动条/等级选择；代表值：low / medium / high 或类似等级,1. 移动端手指拖动滑块边缘 2. 观察值变化 3. 核对答案保存、返回回显和埋点事件,不会因滚动页面导致误触或值跳动,[人工原创],R01
+Q-029,Quiz,Quiz - 姓名/邮箱收集,P0,Happy,用户位于 姓名/邮箱收集 页面；原型为自由文本；代表值：姓名、邮箱或个性化称呼,1. 输入 O'Connor Li 和 valid.user@example.com 2. 提交 3. 核对答案保存、返回回显和埋点事件,常见姓名字符被接受，邮箱 trim 后保存,[AI+人工修改],R01
+Q-030,Quiz,Quiz - 姓名/邮箱收集,P0,Negative,用户位于 姓名/邮箱收集 页面；原型为自由文本；代表值：姓名、邮箱或个性化称呼,1. 输入 a@b、空邮箱、连续空格 2. 提交 3. 核对答案保存、返回回显和埋点事件,显示明确格式错误且不丢失用户已填内容,[AI+人工修改],R01
+Q-031,Quiz,Quiz - 姓名/邮箱收集,P0,Security,用户位于 姓名/邮箱收集 页面；原型为自由文本；代表值：姓名、邮箱或个性化称呼,1. 输入 <script>alert(1)</script> 2. 提交并返回检查展示处 3. 核对答案保存、返回回显和埋点事件,危险字符被转义或拒绝，无脚本执行,[人工原创],R01
+Q-032,Quiz,Quiz - 姓名/邮箱收集,P1,Boundary,用户位于 姓名/邮箱收集 页面；原型为自由文本；代表值：姓名、邮箱或个性化称呼,1. 输入 256 字符长姓名 2. 提交 3. 核对答案保存、返回回显和埋点事件,长度限制明确，错误可恢复,[人工原创],R01
+Q-033,Quiz,Quiz - 图片姿势选择,P1,Happy,用户位于 图片姿势选择 页面；原型为图片选择；代表值：体态、身体类型或训练偏好图片,1. 选择一张图片卡片 2. 继续并返回 3. 核对答案保存、返回回显和埋点事件,图片对应选项被保存，alt/文本标签可核对,[AI生成],R01
+Q-034,Quiz,Quiz - 图片姿势选择,P1,Negative,用户位于 图片姿势选择 页面；原型为图片选择；代表值：体态、身体类型或训练偏好图片,1. 阻断图片资源加载 2. 打开并选择 3. 核对答案保存、返回回显和埋点事件,仍有文本名称或占位提示，不影响选择,[AI+人工修改],R01
+Q-035,Quiz,Quiz - 图片姿势选择,P2,A11y,用户位于 图片姿势选择 页面；原型为图片选择；代表值：体态、身体类型或训练偏好图片,1. 读屏模式聚焦图片选项 2. 选择并提交 3. 核对答案保存、返回回显和埋点事件,控件名称不是无意义文件名,[AI+人工修改],R01
+Q-036,Quiz,Quiz - 图片姿势选择,P2,Compatibility,用户位于 图片姿势选择 页面；原型为图片选择；代表值：体态、身体类型或训练偏好图片,1. 低端移动设备滚动图片网格 2. 快速选择 3. 核对答案保存、返回回显和埋点事件,图片懒加载不造成错位或误选,[人工原创],R01
+Q-037,Quiz,Quiz - 计划生成中,P0,Happy,用户位于 计划生成中 页面；原型为信息展示/Loader；代表值：个性化计划生成,1. 完成所有 Quiz 答案 2. 等待 Loader 结束 3. 核对答案保存、返回回显和埋点事件,只进入一次 Paywall，不重复生成计划,[AI生成],R01
+Q-038,Quiz,Quiz - 计划生成中,P0,Negative,用户位于 计划生成中 页面；原型为信息展示/Loader；代表值：个性化计划生成,1. Loader 期间断网 15 秒后恢复 2. 点击重试或等待恢复 3. 核对答案保存、返回回显和埋点事件,页面可恢复，不重复提交 Quiz 答案,[人工原创],R01
+Q-039,Quiz,Quiz - 计划生成中,P0,Negative,用户位于 计划生成中 页面；原型为信息展示/Loader；代表值：个性化计划生成,1. Loader 期间浏览器后退再前进 2. 观察落点 3. 核对答案保存、返回回显和埋点事件,不会跳过 Paywall，也不丢失已答数据,[人工原创],R01
+Q-040,Quiz,Quiz - 计划生成中,P1,Performance,用户位于 计划生成中 页面；原型为信息展示/Loader；代表值：个性化计划生成,1. 弱网下 Loader 超过 30 秒 2. 观察反馈 3. 核对答案保存、返回回显和埋点事件,展示可理解的等待/重试状态，而不是空白页,[AI+人工修改],R01
+Q-041,Quiz,Quiz - 横向流程/全流程前进/后退,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 连续答完 5 页后逐页后退并修改答案 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,后续推荐基于最新答案重算,[人工原创],R01
+Q-042,Quiz,Quiz - 横向流程/刷新恢复,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 第 10 页刷新浏览器 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,恢复到当前页且已答答案保留,[人工原创],R01
+Q-043,Quiz,Quiz - 横向流程/关闭重进,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 答到一半关闭标签页再从原 URL 进入 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,能恢复进度或明确从头开始，不出现混合状态,[人工原创],R01
+Q-044,Quiz,Quiz - 横向流程/多标签页,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 同一浏览器打开两个 Quiz 标签并分别修改答案 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,最终提交有明确冲突处理或以后提交为准,[人工原创],R01
+Q-045,Quiz,Quiz - 横向流程/慢网,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 用 Slow 3G 完成单选、数值输入、Loader 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,按钮 loading 态清晰，不重复点击提交,[人工原创],R06
+Q-046,Quiz,Quiz - 横向流程/断网,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 提交关键页面时断网再恢复 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,出现重试入口，恢复后只提交一次,[人工原创],R06
+Q-047,Quiz,Quiz - 横向流程/直接跳中间 URL,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 未答前序问题直接访问中间步骤 URL 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,重定向到首个未完成步骤,[人工原创],R01
+Q-048,Quiz,Quiz - 横向流程/浏览器前进后退键,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 使用浏览器按钮而不是页面按钮导航 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,历史栈与页面内进度一致,[人工原创],R01
+Q-049,Quiz,Quiz - 横向流程/语言中途切换,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 第 8 页切换 Accept-Language 或 locale 参数 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,答案状态不丢失，单位/货币随 locale 合理变化,[人工原创],R08
+Q-050,Quiz,Quiz - 横向流程/隐私同意,P0,Negative,用户已开始 Quiz 且至少完成 3 个步骤,1. 首屏未查看 Terms/Privacy 直接开始 2. 继续完成 Quiz 并进入 Paywall 3. 检查答案、推荐结果和埋点序列,同意文案可见且链接可打开，不阻断主流程,[人工原创],R09
+PW-001,Paywall,Paywall - 方案展示,P0,Happy,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. 选择推荐套餐并继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,进入 Checkout，套餐 ID、价格、货币与 Paywall 一致,[AI生成],R03
+PW-002,Paywall,Paywall - 方案展示,P0,Boundary,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. 对每个套餐计算 total price / days 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,日均价展示与四舍五入规则一致,[AI+人工修改],R03
+PW-003,Paywall,Paywall - 方案展示,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. 篡改 DOM 中价格后点击继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,Checkout 使用服务端/状态源价格而不是 DOM 文案,[人工原创],R03
+PW-004,Paywall,Paywall - 方案展示,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. 刷新页面或修改本地时间 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,优惠状态按可信时间处理，不被本地时间绕过,[人工原创],R03
+PW-005,Paywall,Paywall - 方案展示,P2,Localization,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. 切换 en-US 与 de-DE 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,货币符号、小数分隔符、税费文案符合地区预期,[AI+人工修改],R03
+PW-006,Paywall,Paywall - 方案展示,P2,A11y,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. 键盘聚焦套餐卡与 CTA 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,套餐名称、价格、选中态被读屏正确朗读,[AI生成],R03
+PW-007,Paywall,Paywall - 方案展示,P2,Performance,用户已完成 Quiz 并进入 Paywall；关注点：展示 1 周、4 周、12 周或类似套餐,1. Paywall 首次加载弱网 5 秒 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,骨架屏/加载态存在，CTA 不提前提交空价格,[AI+人工修改],R03
+PW-008,Paywall,Paywall - 价格计算,P0,Happy,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. 选择推荐套餐并继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,进入 Checkout，套餐 ID、价格、货币与 Paywall 一致,[AI生成],R03
+PW-009,Paywall,Paywall - 价格计算,P0,Boundary,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. 对每个套餐计算 total price / days 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,日均价展示与四舍五入规则一致,[AI+人工修改],R03
+PW-010,Paywall,Paywall - 价格计算,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. 篡改 DOM 中价格后点击继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,Checkout 使用服务端/状态源价格而不是 DOM 文案,[人工原创],R03
+PW-011,Paywall,Paywall - 价格计算,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. 刷新页面或修改本地时间 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,优惠状态按可信时间处理，不被本地时间绕过,[人工原创],R03
+PW-012,Paywall,Paywall - 价格计算,P2,Localization,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. 切换 en-US 与 de-DE 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,货币符号、小数分隔符、税费文案符合地区预期,[AI+人工修改],R03
+PW-013,Paywall,Paywall - 价格计算,P2,A11y,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. 键盘聚焦套餐卡与 CTA 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,套餐名称、价格、选中态被读屏正确朗读,[AI生成],R03
+PW-014,Paywall,Paywall - 价格计算,P2,Performance,用户已完成 Quiz 并进入 Paywall；关注点：校验总价、日均价、折扣、划线价,1. Paywall 首次加载弱网 5 秒 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,骨架屏/加载态存在，CTA 不提前提交空价格,[AI+人工修改],R03
+PW-015,Paywall,Paywall - 计时器,P0,Happy,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. 选择推荐套餐并继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,进入 Checkout，套餐 ID、价格、货币与 Paywall 一致,[AI生成],R04
+PW-016,Paywall,Paywall - 计时器,P0,Boundary,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. 对每个套餐计算 total price / days 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,日均价展示与四舍五入规则一致,[AI+人工修改],R04
+PW-017,Paywall,Paywall - 计时器,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. 篡改 DOM 中价格后点击继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,Checkout 使用服务端/状态源价格而不是 DOM 文案,[人工原创],R04
+PW-018,Paywall,Paywall - 计时器,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. 刷新页面或修改本地时间 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,优惠状态按可信时间处理，不被本地时间绕过,[人工原创],R04
+PW-019,Paywall,Paywall - 计时器,P2,Localization,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. 切换 en-US 与 de-DE 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,货币符号、小数分隔符、税费文案符合地区预期,[AI+人工修改],R04
+PW-020,Paywall,Paywall - 计时器,P2,A11y,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. 键盘聚焦套餐卡与 CTA 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,套餐名称、价格、选中态被读屏正确朗读,[AI生成],R04
+PW-021,Paywall,Paywall - 计时器,P2,Performance,用户已完成 Quiz 并进入 Paywall；关注点：限时优惠倒计时、归零、刷新、切后台,1. Paywall 首次加载弱网 5 秒 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,骨架屏/加载态存在，CTA 不提前提交空价格,[AI+人工修改],R04
+PW-022,Paywall,Paywall - 退出意图弹窗,P0,Happy,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. 选择推荐套餐并继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,进入 Checkout，套餐 ID、价格、货币与 Paywall 一致,[AI生成],R04
+PW-023,Paywall,Paywall - 退出意图弹窗,P0,Boundary,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. 对每个套餐计算 total price / days 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,日均价展示与四舍五入规则一致,[AI+人工修改],R04
+PW-024,Paywall,Paywall - 退出意图弹窗,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. 篡改 DOM 中价格后点击继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,Checkout 使用服务端/状态源价格而不是 DOM 文案,[人工原创],R04
+PW-025,Paywall,Paywall - 退出意图弹窗,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. 刷新页面或修改本地时间 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,优惠状态按可信时间处理，不被本地时间绕过,[人工原创],R04
+PW-026,Paywall,Paywall - 退出意图弹窗,P2,Localization,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. 切换 en-US 与 de-DE 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,货币符号、小数分隔符、税费文案符合地区预期,[AI+人工修改],R04
+PW-027,Paywall,Paywall - 退出意图弹窗,P2,A11y,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. 键盘聚焦套餐卡与 CTA 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,套餐名称、价格、选中态被读屏正确朗读,[AI生成],R04
+PW-028,Paywall,Paywall - 退出意图弹窗,P2,Performance,用户已完成 Quiz 并进入 Paywall；关注点：关闭、返回、鼠标离开或移动端返回触发,1. Paywall 首次加载弱网 5 秒 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,骨架屏/加载态存在，CTA 不提前提交空价格,[AI+人工修改],R04
+PW-029,Paywall,Paywall - 绕过尝试,P0,Happy,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. 选择推荐套餐并继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,进入 Checkout，套餐 ID、价格、货币与 Paywall 一致,[AI生成],R04
+PW-030,Paywall,Paywall - 绕过尝试,P0,Boundary,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. 对每个套餐计算 total price / days 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,日均价展示与四舍五入规则一致,[AI+人工修改],R04
+PW-031,Paywall,Paywall - 绕过尝试,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. 篡改 DOM 中价格后点击继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,Checkout 使用服务端/状态源价格而不是 DOM 文案,[人工原创],R04
+PW-032,Paywall,Paywall - 绕过尝试,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. 刷新页面或修改本地时间 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,优惠状态按可信时间处理，不被本地时间绕过,[人工原创],R04
+PW-033,Paywall,Paywall - 绕过尝试,P2,Localization,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. 切换 en-US 与 de-DE 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,货币符号、小数分隔符、税费文案符合地区预期,[AI+人工修改],R04
+PW-034,Paywall,Paywall - 绕过尝试,P2,A11y,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. 键盘聚焦套餐卡与 CTA 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,套餐名称、价格、选中态被读屏正确朗读,[AI生成],R04
+PW-035,Paywall,Paywall - 绕过尝试,P2,Performance,用户已完成 Quiz 并进入 Paywall；关注点：直接访问 checkout、改 localStorage/cookie/DOM,1. Paywall 首次加载弱网 5 秒 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,骨架屏/加载态存在，CTA 不提前提交空价格,[AI+人工修改],R04
+PW-036,Paywall,Paywall - 本地化货币,P0,Happy,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. 选择推荐套餐并继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,进入 Checkout，套餐 ID、价格、货币与 Paywall 一致,[AI生成],R08
+PW-037,Paywall,Paywall - 本地化货币,P0,Boundary,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. 对每个套餐计算 total price / days 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,日均价展示与四舍五入规则一致,[AI+人工修改],R08
+PW-038,Paywall,Paywall - 本地化货币,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. 篡改 DOM 中价格后点击继续 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,Checkout 使用服务端/状态源价格而不是 DOM 文案,[人工原创],R08
+PW-039,Paywall,Paywall - 本地化货币,P1,Negative,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. 刷新页面或修改本地时间 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,优惠状态按可信时间处理，不被本地时间绕过,[人工原创],R08
+PW-040,Paywall,Paywall - 本地化货币,P2,Localization,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. 切换 en-US 与 de-DE 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,货币符号、小数分隔符、税费文案符合地区预期,[AI+人工修改],R08
+PW-041,Paywall,Paywall - 本地化货币,P2,A11y,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. 键盘聚焦套餐卡与 CTA 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,套餐名称、价格、选中态被读屏正确朗读,[AI生成],R08
+PW-042,Paywall,Paywall - 本地化货币,P2,Performance,用户已完成 Quiz 并进入 Paywall；关注点：地区、语言、货币、小数格式,1. Paywall 首次加载弱网 5 秒 2. 记录 Paywall 展示值 3. 点击 Continue 或触发对应行为,骨架屏/加载态存在，CTA 不提前提交空价格,[AI+人工修改],R08
+PW-043,Paywall,Paywall - 计时器,P0,Security,用户位于 Paywall，已记录当前套餐与价格,1. 停留到倒计时归零后继续购买 2. 进入下一步或关闭弹窗 3. 核对状态、金额和埋点,价格、文案和 Checkout 金额必须遵循归零后的真实规则，不只改 UI,[人工原创],R04
+PW-044,Paywall,Paywall - 退出意图弹窗,P0,Security,用户位于 Paywall，已记录当前套餐与价格,1. 桌面端鼠标移出视口顶部 2. 进入下一步或关闭弹窗 3. 核对状态、金额和埋点,只触发一次弹窗，关闭后不反复打断购买,[人工原创],R04
+PW-045,Paywall,Paywall - 退出意图弹窗,P0,Security,用户位于 Paywall，已记录当前套餐与价格,1. 移动端点击系统返回键 2. 进入下一步或关闭弹窗 3. 核对状态、金额和埋点,弹窗/浏览器返回行为明确，不造成历史栈死循环,[人工原创],R04
+PW-046,Paywall,Paywall - 绕过尝试,P0,Security,用户位于 Paywall，已记录当前套餐与价格,1. 未完成 Quiz 直接访问 checkout URL 2. 进入下一步或关闭弹窗 3. 核对状态、金额和埋点,被重定向回 Quiz 或 Paywall，不出现空套餐 Checkout,[人工原创],R04
+PW-047,Paywall,Paywall - 本地化货币,P0,Security,用户位于 Paywall，已记录当前套餐与价格,1. VPN/Accept-Language/locale 不一致 2. 进入下一步或关闭弹窗 3. 核对状态、金额和埋点,价格货币来源清楚，Checkout 与 Paywall 不混用货币,[人工原创],R08
+CK-001,Checkout,Checkout - 卡号 Luhn,P0,Negative,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：4000 0000 0000 0002 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,合法格式但支付拒付，前端通过后展示拒付原因,[AI+人工修改],R05
+CK-002,Checkout,Checkout - 卡号 Luhn,P0,Happy,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：4242 4242 4242 4242 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,仅用于格式校验；真实提交请求必须被拦截,[AI+人工修改],R05
+CK-003,Checkout,Checkout - 卡号 Luhn,P0,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：4111 1111 1111 111 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,长度不足时实时提示且禁用提交,[AI+人工修改],R05
+CK-004,Checkout,Checkout - 卡号 Luhn,P1,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：4111 1111 1111 11112 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,长度超出时截断或提示错误,[AI+人工修改],R05
+CK-005,Checkout,Checkout - 卡号 Luhn,P1,Negative,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：0000 0000 0000 0000 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,Luhn 不通过并展示卡号错误,[AI+人工修改],R05
+CK-006,Checkout,Checkout - 卡号粘贴,P1,Compatibility,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：4111-1111-1111-1111 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,粘贴后去除连字符并按 4 位分组展示,[人工原创],R05
+CK-007,Checkout,Checkout - 卡品牌识别,P1,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：3782 822463 10005 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,识别 Amex 15 位并要求 4 位 CVV,[人工原创],R05
+CK-008,Checkout,Checkout - 卡品牌识别,P2,Happy,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：5555 5555 5555 4444 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,识别 Mastercard 并展示正确品牌图标,[人工原创],R05
+CK-009,Checkout,Checkout - 有效期,P0,Negative,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：00/30 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,月份 00 非法,[AI+人工修改],R05
+CK-010,Checkout,Checkout - 有效期,P0,Negative,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：13/30 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,月份 13 非法,[AI+人工修改],R05
+CK-011,Checkout,Checkout - 有效期,P0,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：上个月/今年 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,过期卡提示有效期错误,[AI+人工修改],R05
+CK-012,Checkout,Checkout - 有效期,P1,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：本月/今年 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,按支付网关规则接受或提示需晚于当前月,[AI+人工修改],R05
+CK-013,Checkout,Checkout - CVV,P0,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：12 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,3 位卡 CVV 长度不足,[AI+人工修改],R05
+CK-014,Checkout,Checkout - CVV,P1,Boundary,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：1234 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,Amex 4 位 CVV 可接受，Visa 卡应提示错误,[AI+人工修改],R05
+CK-015,Checkout,Checkout - 持卡人姓名,P2,Happy,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：O'Connor Li 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,允许常见姓名字符并正确提交,[人工原创],R05
+CK-016,Checkout,Checkout - 持卡人姓名,P0,Security,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：<script>alert(1)</script> 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,拒绝或转义危险字符，无脚本执行,[人工原创],R05
+CK-017,Checkout,Checkout - 第三方支付,P1,Compatibility,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：Apple Pay/Google Pay/PayPal 入口 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,可用性与地区、设备能力一致,[人工原创],R07
+CK-018,Checkout,Checkout - 支付网关,P0,Negative,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：拦截 stripe.com 域名 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,展示可理解错误和重试，不吞掉订单状态,[人工原创],R06
+CK-019,Checkout,Checkout - 支付网关,P0,Performance,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：支付请求超时 30 秒 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,按钮恢复可点击，避免重复扣款风险,[人工原创],R06
+CK-020,Checkout,Checkout - 支付网关,P0,Negative,用户已从 Paywall 进入 Checkout；支付请求通过 DevTools 或脚本拦截，禁止真实扣款,1. 在对应字段输入：提交中关闭页面后重进 2. 观察实时格式化与错误提示 3. 点击提交并检查拦截后的响应,不出现已支付/未支付状态混乱,[人工原创],R06
+CK-021,Checkout,Checkout - 邮箱,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 空邮箱 2. 提交表单 3. 检查字段错误、支付请求和埋点,提交前提示必填，不发送支付请求,[AI+人工修改],R05
+CK-022,Checkout,Checkout - 邮箱,P1,Negative,Checkout 表单已加载且套餐金额可见,1. a@b 2. 提交表单 3. 检查字段错误、支付请求和埋点,提示邮箱格式非法,[AI+人工修改],R05
+CK-023,Checkout,Checkout - 邮箱,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 含前后空格的 valid.user@example.com 2. 提交表单 3. 检查字段错误、支付请求和埋点,自动 trim 后通过校验，保存值不含空格,[AI+人工修改],R05
+CK-024,Checkout,Checkout - 邮箱,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 中文邮箱或 IDN 域名 2. 提交表单 3. 检查字段错误、支付请求和埋点,根据产品规则接受 punycode 或给出清晰不支持提示,[AI+人工修改],R05
+CK-025,Checkout,Checkout - 邮编,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 非本地区邮编格式 2. 提交表单 3. 检查字段错误、支付请求和埋点,按所选国家校验邮编格式,[AI+人工修改],R05
+CK-026,Checkout,Checkout - 邮编,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 切换国家后保留旧邮编 2. 提交表单 3. 检查字段错误、支付请求和埋点,旧邮编被清空或重新校验，不带入错误税费,[AI+人工修改],R05
+CK-027,Checkout,Checkout - 国家/地区,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 从 US 切到 DE 2. 提交表单 3. 检查字段错误、支付请求和埋点,税费、货币、邮编字段和支付入口同步刷新,[AI+人工修改],R05
+CK-028,Checkout,Checkout - 国家/地区,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 支付中途切换国家 2. 提交表单 3. 检查字段错误、支付请求和埋点,重新计算税费并要求用户确认金额变化,[AI+人工修改],R05
+CK-029,Checkout,Checkout - 优惠码,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 输入过期优惠码 2. 提交表单 3. 检查字段错误、支付请求和埋点,展示失效原因，原套餐金额不被覆盖,[AI+人工修改],R05
+CK-030,Checkout,Checkout - 优惠码,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 多次快速应用/删除 2. 提交表单 3. 检查字段错误、支付请求和埋点,金额计算稳定，无负数或重复折扣,[AI+人工修改],R05
+CK-031,Checkout,Checkout - 优惠码,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 输入大小写混合优惠码 2. 提交表单 3. 检查字段错误、支付请求和埋点,按业务规则大小写不敏感或给出明确提示,[AI+人工修改],R05
+CK-032,Checkout,Checkout - 优惠码,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 网络超时时应用优惠码 2. 提交表单 3. 检查字段错误、支付请求和埋点,按钮恢复，原金额保持不变，可重试,[AI+人工修改],R05
+CK-033,Checkout,Checkout - 表单整体,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 快速双击 Pay 按钮 2. 提交表单 3. 检查字段错误、支付请求和埋点,只创建一次支付意图,[AI+人工修改],R05
+CK-034,Checkout,Checkout - 表单整体,P1,Negative,Checkout 表单已加载且套餐金额可见,1. Tab 键走完整个表单 2. 提交表单 3. 检查字段错误、支付请求和埋点,焦点顺序与视觉布局一致,[AI+人工修改],R05
+CK-035,Checkout,Checkout - 表单整体,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 浏览器自动填充卡号/邮箱 2. 提交表单 3. 检查字段错误、支付请求和埋点,格式化、品牌识别和错误提示正常触发,[AI+人工修改],R05
+CK-036,Checkout,Checkout - 表单整体,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 提交失败后修改单字段重试 2. 提交表单 3. 检查字段错误、支付请求和埋点,错误提示随字段修正消失，不要求重填全部字段,[AI+人工修改],R05
+CK-037,Checkout,Checkout - 表单整体,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 打开 Checkout 后返回 Paywall 再回来 2. 提交表单 3. 检查字段错误、支付请求和埋点,套餐和优惠状态保持一致，不创建重复订单,[AI+人工修改],R05
+CK-038,Checkout,Checkout - 支付 iframe,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 第三方 iframe 加载失败 2. 提交表单 3. 检查字段错误、支付请求和埋点,展示备用说明或重试入口，不显示空白表单,[AI+人工修改],R05
+CK-039,Checkout,Checkout - 支付 iframe,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 浏览器禁用 third-party cookie 2. 提交表单 3. 检查字段错误、支付请求和埋点,支付组件可用性明确，失败时给出可操作提示,[AI+人工修改],R05
+CK-040,Checkout,Checkout - Apple Pay,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 设备支持但未绑定卡 2. 提交表单 3. 检查字段错误、支付请求和埋点,入口展示/禁用状态符合 Apple Pay 能力检测结果,[AI+人工修改],R05
+CK-041,Checkout,Checkout - Google Pay,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 桌面 Chrome 支持性变化 2. 提交表单 3. 检查字段错误、支付请求和埋点,入口不误导用户，失败后可回到银行卡支付,[AI+人工修改],R05
+CK-042,Checkout,Checkout - PayPal,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 弹窗被浏览器阻止 2. 提交表单 3. 检查字段错误、支付请求和埋点,页面提示允许弹窗或使用其他支付方式,[AI+人工修改],R05
+CK-043,Checkout,Checkout - 错误恢复,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 拒付后立即换卡提交 2. 提交表单 3. 检查字段错误、支付请求和埋点,拒付状态不污染新卡请求，错误文案更新,[AI+人工修改],R05
+CK-044,Checkout,Checkout - 错误恢复,P1,Negative,Checkout 表单已加载且套餐金额可见,1. 支付处理中刷新页面 2. 提交表单 3. 检查字段错误、支付请求和埋点,重进后能查询 pending 状态或安全重试,[AI+人工修改],R05
+X-001,Cross-cutting,Responsive - mobile 375,P1,Compatibility,浏览器视口设置为 mobile 375,1. 打开并操作 首屏年龄选择 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-002,Cross-cutting,Responsive - mobile 375,P1,Compatibility,浏览器视口设置为 mobile 375,1. 打开并操作 数值输入页 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-003,Cross-cutting,Responsive - mobile 375,P1,Compatibility,浏览器视口设置为 mobile 375,1. 打开并操作 Paywall 套餐卡 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-004,Cross-cutting,Responsive - mobile 375,P1,Compatibility,浏览器视口设置为 mobile 375,1. 打开并操作 Checkout 表单 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-005,Cross-cutting,Responsive - mobile 375,P1,Compatibility,浏览器视口设置为 mobile 375,1. 打开并操作 错误提示/弹窗 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-006,Cross-cutting,Responsive - tablet 768,P1,Compatibility,浏览器视口设置为 tablet 768,1. 打开并操作 首屏年龄选择 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-007,Cross-cutting,Responsive - tablet 768,P1,Compatibility,浏览器视口设置为 tablet 768,1. 打开并操作 数值输入页 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-008,Cross-cutting,Responsive - tablet 768,P1,Compatibility,浏览器视口设置为 tablet 768,1. 打开并操作 Paywall 套餐卡 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-009,Cross-cutting,Responsive - tablet 768,P1,Compatibility,浏览器视口设置为 tablet 768,1. 打开并操作 Checkout 表单 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-010,Cross-cutting,Responsive - tablet 768,P1,Compatibility,浏览器视口设置为 tablet 768,1. 打开并操作 错误提示/弹窗 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-011,Cross-cutting,Responsive - desktop 1440,P1,Compatibility,浏览器视口设置为 desktop 1440,1. 打开并操作 首屏年龄选择 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-012,Cross-cutting,Responsive - desktop 1440,P1,Compatibility,浏览器视口设置为 desktop 1440,1. 打开并操作 数值输入页 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-013,Cross-cutting,Responsive - desktop 1440,P1,Compatibility,浏览器视口设置为 desktop 1440,1. 打开并操作 Paywall 套餐卡 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-014,Cross-cutting,Responsive - desktop 1440,P1,Compatibility,浏览器视口设置为 desktop 1440,1. 打开并操作 Checkout 表单 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-015,Cross-cutting,Responsive - desktop 1440,P1,Compatibility,浏览器视口设置为 desktop 1440,1. 打开并操作 错误提示/弹窗 2. 检查文本换行、按钮、键盘和滚动区域 3. 截图对比布局,核心控件不被遮挡，文本不溢出，CTA 始终可见或可滚动到达,[AI+人工修改],R07
+X-016,Cross-cutting,Browser - Chrome latest,P1,Compatibility,使用 Chrome latest 打开漏斗首页,1. 完成 Quiz 代表路径 2. 进入 Paywall 并打开 Checkout 3. 检查输入法、支付入口和返回行为,主路径可完成；浏览器特有能力不可用时有降级或隐藏入口,[AI生成],R07
+X-017,Cross-cutting,Browser - Firefox latest,P1,Compatibility,使用 Firefox latest 打开漏斗首页,1. 完成 Quiz 代表路径 2. 进入 Paywall 并打开 Checkout 3. 检查输入法、支付入口和返回行为,主路径可完成；浏览器特有能力不可用时有降级或隐藏入口,[AI生成],R07
+X-018,Cross-cutting,Browser - Safari latest,P1,Compatibility,使用 Safari latest 打开漏斗首页,1. 完成 Quiz 代表路径 2. 进入 Paywall 并打开 Checkout 3. 检查输入法、支付入口和返回行为,主路径可完成；浏览器特有能力不可用时有降级或隐藏入口,[AI生成],R07
+X-019,Cross-cutting,Browser - Mobile Safari,P1,Compatibility,使用 Mobile Safari 打开漏斗首页,1. 完成 Quiz 代表路径 2. 进入 Paywall 并打开 Checkout 3. 检查输入法、支付入口和返回行为,主路径可完成；浏览器特有能力不可用时有降级或隐藏入口,[AI生成],R07
+X-020,Cross-cutting,Browser - 微信内置浏览器,P1,Compatibility,使用 微信内置浏览器 打开漏斗首页,1. 完成 Quiz 代表路径 2. 进入 Paywall 并打开 Checkout 3. 检查输入法、支付入口和返回行为,主路径可完成；浏览器特有能力不可用时有降级或隐藏入口,[人工原创],R07
+X-021,Cross-cutting,Localization - en-US/USD,P1,Localization,设置 locale/Accept-Language 为 en-US/USD,1. 完成 Quiz 至 Paywall 2. 进入 Checkout 3. 核对价格、日期、单位和错误文案,价格、日期、隐私链接使用英文与美元格式,[AI+人工修改],R08
+X-022,Cross-cutting,Localization - de-DE/EUR,P1,Localization,设置 locale/Accept-Language 为 de-DE/EUR,1. 完成 Quiz 至 Paywall 2. 进入 Checkout 3. 核对价格、日期、单位和错误文案,小数逗号、货币符号位置和订阅文案符合德语地区,[AI+人工修改],R08
+X-023,Cross-cutting,Localization - zh-CN/USD fallback,P1,Localization,设置 locale/Accept-Language 为 zh-CN/USD fallback,1. 完成 Quiz 至 Paywall 2. 进入 Checkout 3. 核对价格、日期、单位和错误文案,无中文资源时稳定回退英文，不出现 key 名,[AI+人工修改],R08
+X-024,Cross-cutting,Localization - Asia/Shanghai 时区,P1,Localization,设置 locale/Accept-Language 为 Asia/Shanghai 时区,1. 完成 Quiz 至 Paywall 2. 进入 Checkout 3. 核对价格、日期、单位和错误文案,计时器和订阅日期不因本地时区产生负数剩余时间,[AI+人工修改],R08
+X-025,Cross-cutting,A11y - 首屏年龄卡片,P2,A11y,使用键盘与读屏检查，不依赖鼠标,1. Tab 到 首屏年龄卡片 2. 使用 Enter/Space 操作 3. 检查 aria-label、错误提示和焦点回收,焦点可见，读屏能理解控件名称/状态/错误；弹窗关闭后焦点回到触发点,[AI+人工修改],R09
+X-026,Cross-cutting,A11y - 多选卡片,P2,A11y,使用键盘与读屏检查，不依赖鼠标,1. Tab 到 多选卡片 2. 使用 Enter/Space 操作 3. 检查 aria-label、错误提示和焦点回收,焦点可见，读屏能理解控件名称/状态/错误；弹窗关闭后焦点回到触发点,[AI+人工修改],R09
+X-027,Cross-cutting,A11y - 数值输入,P2,A11y,使用键盘与读屏检查，不依赖鼠标,1. Tab 到 数值输入 2. 使用 Enter/Space 操作 3. 检查 aria-label、错误提示和焦点回收,焦点可见，读屏能理解控件名称/状态/错误；弹窗关闭后焦点回到触发点,[AI+人工修改],R09
+X-028,Cross-cutting,A11y - Paywall 套餐卡,P2,A11y,使用键盘与读屏检查，不依赖鼠标,1. Tab 到 Paywall 套餐卡 2. 使用 Enter/Space 操作 3. 检查 aria-label、错误提示和焦点回收,焦点可见，读屏能理解控件名称/状态/错误；弹窗关闭后焦点回到触发点,[AI+人工修改],R09
+X-029,Cross-cutting,A11y - Checkout 卡号字段,P2,A11y,使用键盘与读屏检查，不依赖鼠标,1. Tab 到 Checkout 卡号字段 2. 使用 Enter/Space 操作 3. 检查 aria-label、错误提示和焦点回收,焦点可见，读屏能理解控件名称/状态/错误；弹窗关闭后焦点回到触发点,[AI+人工修改],R09
+X-030,Cross-cutting,A11y - 退出意图弹窗,P2,A11y,使用键盘与读屏检查，不依赖鼠标,1. Tab 到 退出意图弹窗 2. 使用 Enter/Space 操作 3. 检查 aria-label、错误提示和焦点回收,焦点可见，读屏能理解控件名称/状态/错误；弹窗关闭后焦点回到触发点,[AI+人工修改],R09
+X-031,Cross-cutting,Performance/Analytics - 首屏 LCP,P1,Performance,开启网络节流并记录 Network/Console,1. 执行代表路径 2. 导出性能与埋点日志 3. 核对失败重试和事件顺序,移动 4G 首屏主要内容 3 秒内可见,[AI生成],R06
+X-032,Cross-cutting,Performance/Analytics - Quiz 连续点击,P1,Performance,开启网络节流并记录 Network/Console,1. 执行代表路径 2. 导出性能与埋点日志 3. 核对失败重试和事件顺序,连续前进不卡死，不出现重复页面,[AI生成],R06
+X-033,Cross-cutting,Performance/Analytics - Paywall 图片资源失败,P1,Performance,开启网络节流并记录 Network/Console,1. 执行代表路径 2. 导出性能与埋点日志 3. 核对失败重试和事件顺序,价格和 CTA 不受图片失败影响,[AI生成],R06
+X-034,Cross-cutting,Performance/Analytics - Checkout JS 延迟加载,P1,Performance,开启网络节流并记录 Network/Console,1. 执行代表路径 2. 导出性能与埋点日志 3. 核对失败重试和事件顺序,支付表单加载前有明确 loading，不允许提交空表单,[AI生成],R06
+X-035,Cross-cutting,Performance/Analytics - 埋点顺序,P1,Performance,开启网络节流并记录 Network/Console,1. 执行代表路径 2. 导出性能与埋点日志 3. 核对失败重试和事件顺序,Quiz step_view/answer_submit/paywall_view/checkout_submit 顺序正确,[人工原创],R01
+S-001,Subscription,Subscription - 试用激活/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 试用激活,1. Checkout 拒付被测试环境模拟为成功后创建试用权益 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,用户获得试用权益，续费日期、金额、取消入口清晰,[AI+人工修改],R10
+S-002,Subscription,Subscription - 试用激活/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 试用激活,1. Checkout 拒付被测试环境模拟为成功后创建试用权益 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,用户获得试用权益，续费日期、金额、取消入口清晰,[人工原创],R10
+S-003,Subscription,Subscription - 试用激活/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 试用激活,1. Checkout 拒付被测试环境模拟为成功后创建试用权益 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,用户获得试用权益，续费日期、金额、取消入口清晰,[AI+人工修改],R10
+S-004,Subscription,Subscription - 试用转正/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 试用转正,1. 试用期结束自动续费 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,订阅转为 active，收据与权益时间一致,[AI+人工修改],R10
+S-005,Subscription,Subscription - 试用转正/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 试用转正,1. 试用期结束自动续费 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,订阅转为 active，收据与权益时间一致,[人工原创],R10
+S-006,Subscription,Subscription - 试用转正/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 试用转正,1. 试用期结束自动续费 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,订阅转为 active，收据与权益时间一致,[AI+人工修改],R10
+S-007,Subscription,Subscription - 续费成功/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 续费成功,1. 下一周期扣费成功 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,权益延长，通知和账单金额一致,[AI+人工修改],R10
+S-008,Subscription,Subscription - 续费成功/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 续费成功,1. 下一周期扣费成功 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,权益延长，通知和账单金额一致,[人工原创],R10
+S-009,Subscription,Subscription - 续费成功/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 续费成功,1. 下一周期扣费成功 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,权益延长，通知和账单金额一致,[AI+人工修改],R10
+S-010,Subscription,Subscription - 续费失败进入 grace/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 续费失败进入 grace,1. 发卡行拒付或余额不足 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,进入 grace period，权益和催付文案按规则变化,[AI+人工修改],R10
+S-011,Subscription,Subscription - 续费失败进入 grace/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 续费失败进入 grace,1. 发卡行拒付或余额不足 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,进入 grace period，权益和催付文案按规则变化,[人工原创],R10
+S-012,Subscription,Subscription - 续费失败进入 grace/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 续费失败进入 grace,1. 发卡行拒付或余额不足 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,进入 grace period，权益和催付文案按规则变化,[AI+人工修改],R10
+S-013,Subscription,Subscription - grace 期内挽回/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 grace 期内挽回,1. 用户更新卡并支付成功 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,状态回 active，历史失败记录保留,[AI+人工修改],R10
+S-014,Subscription,Subscription - grace 期内挽回/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 grace 期内挽回,1. 用户更新卡并支付成功 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,状态回 active，历史失败记录保留,[人工原创],R10
+S-015,Subscription,Subscription - grace 期内挽回/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 grace 期内挽回,1. 用户更新卡并支付成功 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,状态回 active，历史失败记录保留,[AI+人工修改],R10
+S-016,Subscription,Subscription - 主动取消/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 主动取消,1. 用户在下个周期前取消 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,当前已付周期权益保留，自动续费关闭,[AI+人工修改],R10
+S-017,Subscription,Subscription - 主动取消/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 主动取消,1. 用户在下个周期前取消 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,当前已付周期权益保留，自动续费关闭,[人工原创],R10
+S-018,Subscription,Subscription - 主动取消/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 主动取消,1. 用户在下个周期前取消 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,当前已付周期权益保留，自动续费关闭,[AI+人工修改],R10
+S-019,Subscription,Subscription - 取消后退款/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 取消后退款,1. 客服/政策触发退款 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,权益、账单、退款状态一致，不再继续续费,[AI+人工修改],R10
+S-020,Subscription,Subscription - 取消后退款/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 取消后退款,1. 客服/政策触发退款 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,权益、账单、退款状态一致，不再继续续费,[人工原创],R10
+S-021,Subscription,Subscription - 取消后退款/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 取消后退款,1. 客服/政策触发退款 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,权益、账单、退款状态一致，不再继续续费,[AI+人工修改],R10
+S-022,Subscription,Subscription - 升级套餐/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 升级套餐,1. 从月套餐升级到季套餐 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,差价、立即生效/下周期生效规则清晰,[AI+人工修改],R10
+S-023,Subscription,Subscription - 升级套餐/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 升级套餐,1. 从月套餐升级到季套餐 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,差价、立即生效/下周期生效规则清晰,[人工原创],R10
+S-024,Subscription,Subscription - 升级套餐/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 升级套餐,1. 从月套餐升级到季套餐 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,差价、立即生效/下周期生效规则清晰,[AI+人工修改],R10
+S-025,Subscription,Subscription - 降级套餐/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 降级套餐,1. 从季套餐降级到月套餐 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,下周期生效且不丢失当前权益,[AI+人工修改],R10
+S-026,Subscription,Subscription - 降级套餐/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 降级套餐,1. 从季套餐降级到月套餐 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,下周期生效且不丢失当前权益,[人工原创],R10
+S-027,Subscription,Subscription - 降级套餐/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 降级套餐,1. 从季套餐降级到月套餐 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,下周期生效且不丢失当前权益,[AI+人工修改],R10
+S-028,Subscription,Subscription - 地区税费变化/标准流,P0,Happy,基于 Paywall/Terms 文案推断；当前状态为 地区税费变化,1. 订阅期内国家从 US 改为 DE 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,下次续费税费和通知文案符合新地区,[AI+人工修改],R08
+S-029,Subscription,Subscription - 地区税费变化/异常/边界,P1,Negative,基于 Paywall/Terms 文案推断；当前状态为 地区税费变化,1. 订阅期内国家从 US 改为 DE 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,下次续费税费和通知文案符合新地区,[人工原创],R08
+S-030,Subscription,Subscription - 地区税费变化/本地化通知,P2,Localization,基于 Paywall/Terms 文案推断；当前状态为 地区税费变化,1. 订阅期内国家从 US 改为 DE 2. 触发订阅状态变更 3. 检查权益、账单、通知、取消入口和埋点,下次续费税费和通知文案符合新地区,[AI+人工修改],R08

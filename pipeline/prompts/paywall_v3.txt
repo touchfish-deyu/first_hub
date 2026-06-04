@@ -1,0 +1,17 @@
+你是 SDET，请为 BetterMe Pilates Paywall 生成可直接执行的测试用例。
+
+输出要求：
+- 只输出 JSON 数组，不要 Markdown。
+- 每条对象包含：用例 ID、模块、子模块、优先级、用例类型、前置条件、步骤、预期结果、来源标签、关联风险 ID。
+- 模块固定为 Paywall；优先级只能是 P0/P1/P2；用例类型只能是 Happy/Negative/Boundary/Compatibility/A11y/Localization/Performance/Security。
+- 关联风险 ID 只能使用 R03/R04/R08/R09。
+
+覆盖要求：
+- 套餐数量、推荐套餐、CTA 状态。
+- 总价、日均价、折扣、划线价、四舍五入一致性。
+- 倒计时归零、刷新、切后台、本地时间篡改。
+- 退出意图弹窗触发、关闭、重复触发、移动端返回。
+- 绕过尝试：直接访问 Checkout、篡改 localStorage/cookie/DOM。
+- 本地化：locale、货币、小数分隔符、税费文案。
+- 可访问性：键盘焦点、读屏名称、选中态。
+
