@@ -453,69 +453,137 @@ def snapshot_cases(ids, manifest_path):
     if not manifest_path or not manifest_path.exists():
         return []
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    rows = []
-    for state in manifest.get("states", []):
-        path = state.get("path", [])
-        if any(re.search(r"choosing your age|privacy|terms|support@", part, re.I) for part in path):
-            continue
-        options = state.get("options", [])
-        state_id = state.get("state_id", "")
-        path_text = " > ".join(path) if path else "入口页"
-        screenshot = state.get("screenshot", "")
-        html_snapshot = state.get("html", "")
-        filtered_options = [
-            item for item in options
+    states = manifest.get("states", [])
+
+    def is_noise_path(path):
+        return any(re.search(r"choosing your age|privacy|terms|support@", part, re.I) for part in path)
+
+    def clean_options(state):
+        return [
+            item.get("text", "")
+            for item in state.get("options", [])
             if not re.search(r"choosing your age|privacy|terms|support@|over 10 million", item.get("text", ""), re.I)
         ]
-        visible_options = " / ".join(item.get("text", "") for item in filtered_options[:8]) or "无可见选项"
-        module = "Quiz"
-        risk = "R01"
-        state_text = state.get("text_excerpt", "")
-        state_url = state.get("url", "")
-        if re.search(r"card|paypal|payment|checkout|order summary|total", state_text, re.I):
-            module, risk = "Checkout", "R05"
-        elif re.search(r"paywall|checkout|payment", state_url, re.I) or re.search(r"\$\s?\d|€\s?\d|trial price|discount|limited offer", state_text, re.I):
-            module, risk = "Paywall", "R03"
+
+    def find_state(path):
+        for state in states:
+            if state.get("path", []) == path:
+                return state
+        return None
+
+    def snap(*items):
+        paths = []
+        for item in items:
+            if item:
+                paths.extend([item.get("screenshot", ""), item.get("html", "")])
+        return "; ".join(p for p in paths if p)
+
+    entry = find_state([])
+    goal_state = find_state(["Age: 18-29", "CONTINUE"])
+    rows = []
+
+    # 1) Age branches: business value is state transition, persistence, and branch-specific downstream entry.
+    for age in ["Age: 18-29", "Age: 30-39", "Age: 40-49", "Age: 50+"]:
+        after_age = find_state([age])
         rows.append(row(
-            ids.next("Q" if module == "Quiz" else "PW" if module == "Paywall" else "CK"),
-            module,
-            f"{module} - 点击快照/{state_id}",
+            ids.next("Q"),
+            "Quiz",
+            f"Quiz - 年龄分支/{age}",
             "P0",
             "Happy",
-            f"已通过 crawl_funnel.py 点击到路径：{path_text}",
+            f"已保存入口页快照；入口页可见年龄选项：{' / '.join(clean_options(entry)) if entry else '见快照'}",
             step_text(
-                f"从入口页按路径点击：{path_text}",
-                f"打开快照并核对当前可见选项：{visible_options}",
-                "继续点击每个可见选项并确认下一步快照、状态保存和埋点一致",
+                f"在入口页点击 {age}",
+                "等待进入下一步并打开对应点击后快照",
+                "使用浏览器后退返回入口页，检查该年龄选择不会被错误替换为其它年龄段",
             ),
-            "页面文案、选项集合、URL、返回回显和下一步跳转均与快照记录一致；不同选项进入的后续快照不能混淆",
+            f"点击 {age} 后进入后续 Quiz 状态；URL/进度/可见 CTA 与快照一致；返回后同层其它年龄分支不应被误选或混淆",
             "[人工原创]",
-            risk,
-            path_text,
-            f"{screenshot}; {html_snapshot}",
+            "R01",
+            f"入口页 > {age}",
+            snap(entry, after_age),
         ))
 
-        for option in filtered_options[:6]:
-            option_text = option.get("text", "")
-            rows.append(row(
-                ids.next("Q" if module == "Quiz" else "PW" if module == "Paywall" else "CK"),
-                module,
-                f"{module} - 选项分支/{state_id}",
-                "P1",
-                "Boundary",
-                f"当前快照为 {state_id}；漏斗路径：{path_text}",
-                step_text(
-                    f"在该快照点击选项：{option_text}",
-                    "保存点击后的新快照、HTML 和可见选项列表",
-                    "与同层其它选项分支对比下一步页面差异",
-                ),
-                "每个选项分支均产生独立、可追溯的下一步快照；推荐文案、字段约束和下一步测试点按分支差异处理",
-                "[人工原创]",
-                risk,
-                f"{path_text} > {option_text}",
-                f"{screenshot}; {html_snapshot}",
-            ))
+    # 2) Continue transition: keep one concrete transition test instead of one per age.
+    rows.append(row(
+        ids.next("Q"),
+        "Quiz",
+        "Quiz - 年龄后 Continue 过渡",
+        "P0",
+        "Happy",
+        "已选择 Age: 18-29，并保存 Age: 18-29 后续状态快照",
+        step_text(
+            "点击 Age: 18-29 后页面出现 CONTINUE",
+            "点击 CONTINUE 进入目标选择页",
+            "核对目标选择页快照中的选项集合、进度条和返回按钮",
+        ),
+        "目标选择页应展示 Lose weight / Increase muscle strength / Develop flexibility / Reduce stress & worry / Improve posture；进度条前进且浏览器返回可回到年龄选择链路",
+        "[人工原创]",
+        "R01",
+        "Age: 18-29 > CONTINUE",
+        snap(find_state(["Age: 18-29"]), goal_state),
+    ))
+
+    # 3) Goal branches: keep branch-specific business assertions rather than generic screenshot assertions.
+    goal_expectations = {
+        "Lose weight": "后续问题应允许验证当前体重、目标体重和减重目标之间的约束；目标体重高于当前体重时必须被拦截或解释",
+        "Increase muscle strength": "后续推荐应偏向力量/肌肉训练，不应强制出现减重型目标体重约束作为主路径必填",
+        "Develop flexibility": "后续问题和推荐文案应偏向柔韧性、拉伸或活动度；返回修改目标后文案需同步刷新",
+        "Reduce stress & worry": "后续问题应关注压力、放松或习惯，不应默认套用减重承诺或体重下降结果",
+        "Improve posture": "后续问题应关注姿态、背部/肩颈或体态改善，推荐文案不能与其它目标分支混用",
+    }
+    for goal, expected in goal_expectations.items():
+        rows.append(row(
+            ids.next("Q"),
+            "Quiz",
+            f"Quiz - 目标分支/{goal}",
+            "P0" if goal == "Lose weight" else "P1",
+            "Boundary",
+            f"已进入目标选择页；目标页快照可见选项：{' / '.join(clean_options(goal_state)) if goal_state else '见快照'}",
+            step_text(
+                f"在目标选择页点击 {goal}",
+                "保存点击后的下一步状态，并继续完成 1-2 个后续问题",
+                "返回目标选择页改选其它目标，检查后续文案、字段约束和埋点是否按最新目标刷新",
+            ),
+            expected,
+            "[人工原创]",
+            "R01",
+            f"Age: 18-29 > CONTINUE > {goal}",
+            snap(goal_state),
+        ))
+
+    write_snapshot_review(manifest)
     return rows
+
+
+def write_snapshot_review(manifest):
+    docs = root() / "docs"
+    docs.mkdir(parents=True, exist_ok=True)
+    lines = [
+        "# 漏斗点击快照清单",
+        "",
+        "本文件记录 `pipeline/crawl_funnel.py` 真实点击 BetterMe 漏斗后保存的快照。CSV 只保留业务相关分支用例；完整快照清单放在这里，避免把纯快照追踪项混入核心测试用例。",
+        "",
+        f"- 目标 URL：{manifest.get('target_url', '')}",
+        f"- 快照状态数：{manifest.get('state_count', 0)}",
+        f"- 视口：{manifest.get('viewport', {})}",
+        "",
+        "| 状态 ID | 漏斗路径 | 可见选项 | 截图 | HTML | 是否进入 CSV |",
+        "|---|---|---|---|---|---|",
+    ]
+    for state in manifest.get("states", []):
+        path = state.get("path", [])
+        path_text = " > ".join(path) if path else "入口页"
+        options = " / ".join(
+            item.get("text", "")
+            for item in state.get("options", [])
+            if not re.search(r"choosing your age|privacy|terms|support@|over 10 million", item.get("text", ""), re.I)
+        ) or "无"
+        in_csv = "是，作为业务分支证据" if not any(re.search(r"choosing your age|privacy|terms|support@", part, re.I) for part in path) else "否，噪声/法务链接路径"
+        lines.append(
+            f"| {state.get('state_id', '')} | {path_text} | {options} | `{state.get('screenshot', '')}` | `{state.get('html', '')}` | {in_csv} |"
+        )
+    (docs / "funnel_snapshot_manifest_review.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def generate_cases(manifest_path=None):

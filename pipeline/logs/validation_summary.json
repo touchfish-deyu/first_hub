@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-06-04T09:26:24.541568+00:00",
+  "generated_at": "2026-06-12T07:55:40.859893+00:00",
   "mode": "offline",
-  "total_cases": 225,
+  "total_cases": 216,
   "by_module": {
-    "Quiz": 69,
+    "Quiz": 60,
     "Paywall": 47,
     "Checkout": 44,
     "Cross-cutting": 35,
     "Subscription": 30
   },
   "by_type": {
-    "Happy": 35,
+    "Happy": 34,
     "Negative": 72,
-    "Boundary": 36,
+    "Boundary": 28,
     "Compatibility": 25,
     "A11y": 16,
     "Localization": 20,
@@ -22,10 +22,10 @@
   "by_source": {
     "[AI生成]": 31,
     "[AI+人工修改]": 114,
-    "[人工原创]": 80
+    "[人工原创]": 71
   },
-  "human_reviewed_ratio": 0.8622,
-  "snapshot_case_count": 19,
+  "human_reviewed_ratio": 0.8565,
+  "snapshot_case_count": 10,
   "page_context": {
     "source": "saved_html_snapshot",
     "title": "Pilates for beginners",
